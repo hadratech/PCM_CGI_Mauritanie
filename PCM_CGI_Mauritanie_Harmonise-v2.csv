@@ -1,0 +1,82 @@
+Code,Nom du compte,Type,Lettrage des paiements,Sociétés,État,Nature,Impôts applicables,Risque CGI
+03000000,COMPTE DE BILAN D'OUVERTURE (حساب الميزانية الافتتاحية),Hors bilan,False,DELTA TES,,,
+04000000,COMPTE DE BILAN DE CLOTURE (حساب الميزانية الختامية),Hors bilan,False,DELTA TES,,,
+10000000,CAPITAL SOCIAL (رأس المال الاجتماعي),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10010000,CAPITAL SOUSCRIT - NON APPELÉ (رأس مال مكتتب غير مستدعى),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10020000,CAPITAL SOUSCRIT - APPELÉ NON VERSÉ (رأس مال مكتتب مستدعى غير مدفوع),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10030000,CAPITAL SOUSCRIT APPELÉ VERSÉ (رأس مال مكتتب مستدعى ومدفوع),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10410000,PRIMES D'ÉMISSION (علاوات الإصدار),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10420000,PRIMES DE FUSION (علاوات الاندماج),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10430000,PRIMES D'APPORT (علاوات المساهمة),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+10500000,FONDS DE DOTATION (صناديق التخصيص),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+10600000,ÉCARTS DE RÉÉVALUATION (فروق إعادة التقييم),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+10800000,COMPTE DE L'EXPLOITANT (حساب المستغل),Capitaux propres,False,DELTA TES,BILAN,Actif,"IS/IBAPP, ITS",Moyen
+11000000,RÉSERVE LÉGALE (الاحتياطي القانوني),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+11300000,RÉSERVES STATUTAIRES OU CONTRACTUELLES (الاحتياطيات النظامية أو التعاقدية),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+11400000,RÉSERVES RÉGLEMENTÉES (الاحتياطيات المنظمة),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+11500000,RÉSERVE LIBRES (احتياطيات حرة),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+11600000,AUTRES RÉSERVES (احتياطيات أخرى),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+12000000,REPORT À NOUVEAU CRÉDITEUR (الترحيل الجديد الدائن),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Élevé
+12900000,REPORT À NOUVEAU DÉBITEUR (الترحيل الجديد المدين),Capitaux propres,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+13000000,RÉSULTAT DE L'EXERCICE BÉNÉFICE (نتيجة السنة المالية ربح),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Élevé
+13900000,RÉSULTAT DE L'EXERCICE PERTE (نتيجة السنة المالية خسارة),Capitaux propres,False,DELTA TES,BILAN,Passif,IS/IBAPP,Moyen
+14000000,SUBVENTIONS D'ÉQUIPEMENT REÇUES (إعانات المعدات المتلقاة),Capitaux propres,False,DELTA TES,BILAN,Passif,"IS/IBAPP, TVA",Élevé
+15000000,PLUS-VALUES RÉINVESTIES (الأرباح الرأسمالية المعاد استثمارها),Dettes à court terme,False,DELTA TES,BILAN,Passif,IS/IBAPP,Élevé
+16000000,EMPRUNTS OBLIGATAIRES (القروض السندية),Dettes à court terme,False,DELTA TES,BILAN,Passif,"IS/IBAPP, IRCM",Faible
+16200000,EMPRUNTS AUPRÈS DES ÉTABLISSEMENTS DE CRÉDIT (قروض من مؤسسات الائتمان),Dettes à court terme,False,DELTA TES,BILAN,Passif,"IS/IBAPP, TVA",Faible
+16510000,DÉPÔTS REÇUS (الودائع المتلقاة),Dettes à court terme,False,DELTA TES,BILAN,Passif,IS/IBAPP,Faible
+19000000,PROVISION POUR RISQUES (مخصصات المخاطر),Dettes à court terme,False,DELTA TES,BILAN,Passif,IS/IBAPP,Élevé
+19010000,PROVISIONS POUR LITIGES (مخصصات النزاعات),Dettes à court terme,False,DELTA TES,BILAN,Passif,IS/IBAPP,Élevé
+20000000,FRAIS D'ÉTABLISSEMENT (مصاريف التأسيس),Actifs non courants,False,DELTA TES,BILAN,Actif,IS/IBAPP,Faible
+20501000,CONCESSIONS, BREVETS, LICENCES ET LOGICIELS (الامتيازات وبراءات الاختراع والتراخيص والبرمجيات),Actifs non courants,False,DELTA TES,BILAN,Actif,IS/IBAPP,Faible
+21060000,TERRAINS BÂTIS (الأراضي المبنية),Actifs immobilisés,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+21200000,BÂTIMENTS INDUSTRIELS (المباني الصناعية),Actifs immobilisés,False,DELTA TES,BILAN,Actif,"IS/IBAPP, TVA",Moyen
+21400000,MATÉRIEL D'EXPLOITATION (معدات التشغيل),Actifs immobilisés,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+21500000,MATÉRIEL DE TRANSPORT (معدات النقل),Actifs immobilisés,False,DELTA TES,BILAN,Actif,"IS/IBAPP, TVA",Moyen
+21600000,MATÉRIEL INFORMATIQUE (المعدات المعلوماتية),Actifs immobilisés,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+21800000,MOBILIER DE BUREAU (أثاث المكاتب),Actifs immobilisés,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+27000000,TITRES DE PARTICIPATION (سندات المساهمة),Actifs non courants,False,DELTA TES,BILAN,Actif,IS/IBAPP,Faible
+28000000,AMORTISSEMENTS FRAIS D'ÉTABLISSEMENT (إهتلاك مصاريف التأسيس),Actifs non courants,False,DELTA TES,BILAN,Actif(-),IS/IBAPP,Moyen
+28120000,AMORTISSEMENTS CONSTRUCTIONS (إهتلاك المباني),Actifs non courants,False,DELTA TES,BILAN,Actif(-),IS/IBAPP,Moyen
+28140000,AMORTISSEMENTS MATÉRIEL EXPLOITATION (إهتلاك معدات التشغيل),Actifs non courants,False,DELTA TES,BILAN,Actif(-),IS/IBAPP,Moyen
+28150000,AMORTISSEMENTS MATÉRIEL TRANSPORT (إهتلاك معدات النقل),Actifs non courants,False,DELTA TES,BILAN,Actif(-),IS/IBAPP,Moyen
+30000000,STOCKS DE MARCHANDISES (مخزون البضائع),Actifs circulants,False,DELTA TES,BILAN,Actif,"IS/IBAPP, TVA",Moyen
+31000000,MATIÈRES PREMIÈRES (المواد الأولية),Actifs circulants,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+35010000,STOCKS PRODUITS FINIS (مخزون المنتجات النهائية),Actifs circulants,False,DELTA TES,BILAN,Actif,IS/IBAPP,Moyen
+40000000,FOURNISSEURS ORDINAIRES (الموردون العاديون),Fournisseur,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+40810000,FACTURES NON PARVENUES - FOURNISSEURS (فواتير غير مستلمة - موردون),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+40900000,FOURNISSEURS AVANCE ET ACOMPTES (الموردون تسبيقات ودفعات مقدمة),Dettes à court terme,False,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+41000000,CLIENTS ORDINAIRES (العملاء العاديون),Client,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+41200000,CLIENTS DOUTEUX OU LITIGIEUX (عملاء مشكوك فيهم أو متنازع عليهم),Actifs circulants,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+42000000,PERSONNEL - RÉMUNÉRATIONS DUES (الأفراد - الأجور المستحقة),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+42500000,PERSONNEL - AVANCES ET ACOMPTES (الأفراد - سلف ودفعات),Actifs circulants,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+43200000,ÉTAT - IMPÔTS SUR LES BÉNÉFICES (الدولة - ضرائب الأرباح),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+43400000,ÉTAT - IMPÔTS SUR TRAITEMENTS ET SALAIRES (الدولة - ضريبة الأجور والرواتب ITS),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+43500000,ÉTAT - TVA DÉDUCTIBLE (الدولة - ضريبة القيمة المضافة القابلة للخصم),Actifs circulants,False,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+43550000,ÉTAT - TVA À DÉCAISSER (الدولة - ضريبة القيمة المضافة للدفع),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+43570000,ÉTAT - TVA COLLECTÉE (الدولة - ضريبة القيمة المضافة المحصلة),Dettes à court terme,False,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+44000000,SÉCURITÉ SOCIALE CNSS (الضمان الاجتماعي),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Moyen
+45500000,ASSOCIÉS - DIVIDENDES À PAYER (الشركاء - أرباح مستحقة الدفع),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Élevé
+45600000,COMPTES COURANTS DES ASSOCIÉS (الحسابات الجارية للشركاء),Dettes à court terme,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Élevé
+51000000,PRETS A COURT TERME (قروض قصيرة الأجل),Banque et espèces,False,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+53000000,CAISSE (الصندوق),Actifs circulants,False,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+55000001,BANQUE (البنك),Banque et espèces,False,DELTA TES,BILAN,Actif,"IS/IBAPP, IRCM",Faible
+58000000,VIREMENT DE FONDS (تحويل الأموال),Actifs circulants,True,DELTA TES,BILAN,Neutre,IS/IBAPP,Faible
+60010000,ACHATS DE MARCHANDISES (مشتريات البضائع),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, TVA",Faible
+60100000,ACHATS MATIÈRES PREMIÈRES (مشتريات المواد الأولية),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Faible
+60610200,EAU ET ÉLECTRICITÉ (الماء والكهرباء),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Faible
+61000000,SOUS-TRAITANCE GÉNÉRALE (المقاولة من الباطن),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, TVA, RAS",Moyen
+62000000,LOCATIONS IMMOBILIÈRES (الإيجارات العقارية),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, TVA",Moyen
+62160000,MAINTENANCE (الصيانة),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, TVA",Moyen
+63200000,FRAIS TÉLÉCOMMUNICATIONS (مصاريف الاتصالات),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Faible
+63310000,HONORAIRES (الأتعاب),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, ITS, RAS, TVA",Élevé
+64300000,JETONS DE PRÉSENCE (مكافآت الحضور),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, IRCM",Élevé
+65000000,SALAIRES ET APPOINTEMENTS (الرواتب والأجور),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, ITS, TA",Élevé
+65200000,COTISATIONS DE SÉCURITÉ SOCIALE (اشتراكات الضمان الاجتماعي),Charges,False,DELTA TES,CPC,Charge,"IS/IBAPP, ITS, TA",Élevé
+66010000,PATENTE ET DROIT DE LICENCE (الضريبة المهنية الباتينت),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Moyen
+66050000,TAXE D'APPRENTISSAGE (ضريبة التمهن),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Moyen
+67800000,PERTES DE CHANGE (خسائر الصرف),Charges,False,DELTA TES,CPC,Hors exploitation,"IS/IBAPP, TVA",Moyen
+68000000,DOTATIONS AUX AMORTISSEMENTS (مخصصات الإهتلاك),Charges,False,DELTA TES,CPC,Charge calculée,IS/IBAPP,Élevé
+69000000,IMPÔTS SUR LES BÉNÉFICES (ضرائب الأرباح),Charges,False,DELTA TES,CPC,Charge,IS/IBAPP,Élevé
+70000000,VENTES DE MARCHANDISES (مبيعات البضائع),Revenus,False,DELTA TES,CPC,Produit,"IS/IBAPP, TVA",Faible
+70170000,VENTES DE PRESTATIONS DE SERVICES (مبيعات تقديم الخدمات),Revenus,False,DELTA TES,CPC,Produit,"IS/IBAPP, TVA",Faible
