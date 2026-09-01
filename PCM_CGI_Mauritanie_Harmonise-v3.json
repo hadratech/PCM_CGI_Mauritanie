@@ -7620,7 +7620,7 @@
     "etat": "CPC",
     "nat": "Charge",
     "hors_expl": false,
-    "resume": "Frais postaux – Déductibles.",
+    "resume": "Télécommunications – TVA 18% (téléphonie), 16% (streaming LFR2026).",
     "traitements": [
       {
         "impot": "IS/IBAPP",
@@ -7629,12 +7629,23 @@
         "desc": "Charge déductible.",
         "conditions": [],
         "alerte": ""
+      },
+      {
+        "impot": "TVA",
+        "art": "Art. 210 CGI (LFR2026)",
+        "qual": "Imposable",
+        "desc": "TVA 18% pour services de téléphonie. TVA 16% pour services de streaming (nouveau régime LFR2026).",
+        "conditions": [
+          "Distinguer téléphonie (18%) et streaming (16%)"
+        ],
+        "alerte": "Nouvelle imposition des services de streaming (LFR2026)"
       }
     ],
     "parent": null,
-    "children": [],
-    "risque": "faible",
-    "cpc_link": null
+    "children": ["6320", "6321", "6322"],
+    "risque": "moyen",
+    "cpc_link": null,
+    "source": "LFR_2026"
   },
   {
     "code": "633",
@@ -7844,6 +7855,179 @@
     "cpc_link": null
   },
   {
+    "code": "6341",
+    "label": "Services de publicité en ligne",
+    "etat": "CPC",
+    "nat": "Charge",
+    "hors_expl": false,
+    "resume": "Publicité en ligne – Déductible IS. TVA 16% (LFR2026).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 14(1°) CGI (LFR2026)",
+        "qual": "Déductible",
+        "desc": "Charge déductible si NIF fournisseur valide et facture régulière.",
+        "conditions": [
+          "NIF du fournisseur actif, non radié, non suspendu",
+          "Facture régulière"
+        ],
+        "alerte": "Vérification NIF obligatoire (LFR2026)"
+      },
+      {
+        "impot": "TVA",
+        "art": "Art. 210 CGI (LFR2026)",
+        "qual": "Imposable",
+        "desc": "Service numérique imposable à la TVA 16% si utilisé en Mauritanie.",
+        "conditions": [
+          "Critères de localisation : IP, téléphone, domiciliation",
+          "Si fournisseur non-résident : immatriculation TVA obligatoire"
+        ],
+        "alerte": "Régime simplifié d'immatriculation pour non-résidents (Art.221 LFR2026)"
+      },
+      {
+        "impot": "RAS",
+        "art": "Art. 132-133 CGI",
+        "qual": "Conditionnelle",
+        "desc": "RAS 5% si versé à un non-résident (sauf convention fiscale).",
+        "conditions": [
+          "Taux RAS : 5% pour prestations intellectuelles"
+        ],
+        "alerte": ""
+      }
+    ],
+    "parent": "634",
+    "children": [],
+    "risque": "élevé",
+    "cpc_link": null,
+    "source": "LFR_2026"
+  },
+  {
+    "code": "6342",
+    "label": "Services de cloud computing (SaaS, hébergement, stockage)",
+    "etat": "CPC",
+    "nat": "Charge",
+    "hors_expl": false,
+    "resume": "Cloud computing – Déductible IS. TVA 16% (LFR2026).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 14(1°) CGI (LFR2026)",
+        "qual": "Déductible",
+        "desc": "Charge déductible si NIF fournisseur valide.",
+        "conditions": [
+          "NIF du fournisseur actif, non radié, non suspendu"
+        ],
+        "alerte": "Vérification NIF obligatoire"
+      },
+      {
+        "impot": "TVA",
+        "art": "Art. 210 CGI (LFR2026)",
+        "qual": "Imposable",
+        "desc": "Service numérique imposable à la TVA 16%.",
+        "conditions": [
+          "Régime simplifié d'immatriculation pour non-résidents"
+        ],
+        "alerte": ""
+      },
+      {
+        "impot": "RAS",
+        "art": "Art. 132-133 CGI",
+        "qual": "Conditionnelle",
+        "desc": "RAS 5% si versé à un non-résident (sauf convention fiscale).",
+        "conditions": [],
+        "alerte": ""
+      }
+    ],
+    "parent": "634",
+    "children": [],
+    "risque": "élevé",
+    "cpc_link": null,
+    "source": "LFR_2026"
+  },
+  {
+    "code": "6343",
+    "label": "Services d'intermédiation par plateformes numériques",
+    "etat": "CPC",
+    "nat": "Charge",
+    "hors_expl": false,
+    "resume": "Plateformes numériques – TVA sur commission + opération principale (Art.221-bis LFR2026).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 14(1°) CGI (LFR2026)",
+        "qual": "Déductible",
+        "desc": "Charge déductible si NIF fournisseur valide.",
+        "conditions": [
+          "NIF du fournisseur actif"
+        ],
+        "alerte": "Vérification NIF obligatoire"
+      },
+      {
+        "impot": "TVA",
+        "art": "Art. 221-bis CGI (LFR2026)",
+        "qual": "Imposable",
+        "desc": "La plateforme est redevable de la TVA sur sa commission (16%).",
+        "conditions": [
+          "Si plateforme encaisse le prix → redevable sur opération principale (16%)",
+          "Si plateforme ne remplit pas les conditions → TVA collectée par le fournisseur sous-jacent"
+        ],
+        "alerte": "Responsabilité solidaire du fournisseur sous-jacent en cas de fraude"
+      },
+      {
+        "impot": "RAS",
+        "art": "Art. 131-133 CGI",
+        "qual": "Conditionnelle",
+        "desc": "RAS 2% sur les commissions versées aux résidents.",
+        "conditions": [],
+        "alerte": ""
+      }
+    ],
+    "parent": "634",
+    "children": [],
+    "risque": "élevé",
+    "cpc_link": null,
+    "source": "LFR_2026"
+  },
+  {
+    "code": "6344",
+    "label": "Services d'intelligence artificielle et d'assistance automatisée",
+    "etat": "CPC",
+    "nat": "Charge",
+    "hors_expl": false,
+    "resume": "IA et services automatisés – Déductibles IS. TVA 16% (LFR2026).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 14(1°) CGI (LFR2026)",
+        "qual": "Déductible",
+        "desc": "Charge déductible si NIF fournisseur valide.",
+        "conditions": [],
+        "alerte": ""
+      },
+      {
+        "impot": "TVA",
+        "art": "Art. 210 CGI (LFR2026)",
+        "qual": "Imposable",
+        "desc": "Services IA imposables à la TVA 16%.",
+        "conditions": [],
+        "alerte": ""
+      },
+      {
+        "impot": "RAS",
+        "art": "Art. 132-133 CGI",
+        "qual": "Conditionnelle",
+        "desc": "RAS 5% si versé à un non-résident.",
+        "conditions": [],
+        "alerte": ""
+      }
+    ],
+    "parent": "634",
+    "children": [],
+    "risque": "élevé",
+    "cpc_link": null,
+    "source": "LFR_2026"
+  },
+  {
     "code": "635",
     "label": "Services bancaires",
     "etat": "CPC",
@@ -8026,6 +8210,39 @@
     "cpc_link": null
   },
   {
+    "code": "6381",
+    "label": "Frais de vérification NIF fournisseurs",
+    "etat": "CPC",
+    "nat": "Charge",
+    "hors_expl": false,
+    "resume": "Frais de vérification NIF – Déductibles IS (LFR2026).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 14(1°) CGI (LFR2026)",
+        "qual": "Déductible",
+        "desc": "Frais exposés pour la vérification NIF (Art.14 LFR2026) déductibles.",
+        "conditions": [
+          "Justification des frais engagés"
+        ],
+        "alerte": "Obligation légale depuis LFR2026"
+      },
+      {
+        "impot": "TVA",
+        "art": "—",
+        "qual": "Neutre",
+        "desc": "Sans impact TVA direct.",
+        "conditions": [],
+        "alerte": ""
+      }
+    ],
+    "parent": "638",
+    "children": [],
+    "risque": "faible",
+    "cpc_link": null,
+    "source": "LFR_2026"
+  },
+  {
     "code": "640",
     "label": "Fermages et revenus de la terre",
     "etat": "CPC",
@@ -8194,6 +8411,29 @@
     "children": [],
     "risque": "élevé",
     "cpc_link": null
+  },
+  {
+    "code": "(0)6471",
+    "label": "Amende pour absence de compte bancaire dédié (Art.L.16 bis)",
+    "etat": "CPC",
+    "nat": "Hors exploitation",
+    "hors_expl": true,
+    "resume": "Amende L.16 bis – NON déductible (Art.23 CGI).",
+    "traitements": [
+      {
+        "impot": "IS/IBAPP",
+        "art": "Art. 23 CGI / Art.L.16 bis (LFR2026)",
+        "qual": "Non déductible",
+        "desc": "Amende fiscale forfaitaire de 1 000 000 MRU par exercice pour absence de compte bancaire dédié à l'activité professionnelle.",
+        "conditions": [],
+        "alerte": "Non déductible (Art.23 CGI)"
+      }
+    ],
+    "parent": "(0)647",
+    "children": [],
+    "risque": "élevé",
+    "cpc_link": null,
+    "source": "LFR_2026"
   },
   {
     "code": "(0)648",

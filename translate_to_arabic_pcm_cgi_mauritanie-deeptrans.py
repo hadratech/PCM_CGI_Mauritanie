@@ -34,5 +34,7 @@ for item in data:
         item['label'] = label_fr  # on garde l'original
 
 # Sauvegarder le nouveau fichier JSON
+with open('PCM_CGI_Mauritanie_Bilingue.json', 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, indent=4)
 
 print("✅ Traduction terminée. Fichier JSON généré : PCM_CGI_Mauritanie_Bilingue.json")
