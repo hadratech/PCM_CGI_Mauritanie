@@ -1,4 +1,4 @@
-Code,Nom du compte,Type,Lettrage des paiements,Sociétés,État,Nature,Impôts applicables,Risque CGI,Hiérarchie
+Code,Nom du compte,Type,Lettrage des paiements,Sociétés,État,Nature,Impôts applicables,Risque CGI,parent
 100,Capital individuel ou capital social - رأس المال الفردي أو رأس المال الاجتماعي,Capitaux propres,False,DELTA TES,BILAN,,,faible,
 1001,Capital souscrit-non appelé - رأس المال المكتتب -- لا يسمى,Capitaux propres,False,DELTA TES,BILAN,,,faible,100
 1002,Capital souscrit-appelé non versé - رأس المال المكتتب غير المدفوع,Capitaux propres,False,DELTA TES,BILAN,,,faible,100
