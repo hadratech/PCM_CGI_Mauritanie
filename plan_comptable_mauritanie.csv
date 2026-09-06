@@ -1,551 +1,439 @@
-Code,Nom du compte,Type,Lettrage des paiements,Sociétés,État,Nature,Impôts applicables,Risque CGI,Hiérarchie
-100,"Capital individuel ou capital social - رأس المال الفردي أو رأس المال الاجتماعي",Equity,False,DELTA TES,BILAN,,,faible,
-1001,"Capital souscrit-non appelé - رأس المال المكتتب -- لا يسمى",Equity,False,DELTA TES,BILAN,,,faible,100
-1002,"Capital souscrit-appelé non versé - رأس المال المكتتب غير المدفوع",Equity,False,DELTA TES,BILAN,,,faible,100
-1003,"Capital souscrit-appelé, versé - رأس المال المكتتب به، المدفوع",Equity,False,DELTA TES,BILAN,,,faible,100
-10030,"Capital non amorti - رأس المال غير المطفأ",Equity,False,DELTA TES,BILAN,,,faible,1003
-10031,"Capital amorti - رأس المال المطفأ",Equity,False,DELTA TES,BILAN,,,faible,1003
-104,"Primes liées au capital social - المكافآت المرتبطة برأس المال",Equity,False,DELTA TES,BILAN,,,faible,
-1041,"Prime d'émission - حصة قسط",Equity,False,DELTA TES,BILAN,,,faible,104
-1042,"Prime de fusion - مكافأة الاندماج",Equity,False,DELTA TES,BILAN,,,faible,104
-1043,"Prime d'apport - مكافأة المساهمة",Equity,False,DELTA TES,BILAN,,,faible,104
-105,"Fonds de dotation - صندوق الوقف",Equity,False,DELTA TES,BILAN,,,faible,
-106,"Écarts de réévaluation - فروق إعادة التقييم",Equity,False,DELTA TES,BILAN,,,faible,
-108,"Compte de l'exploitant - حساب المشغل",Equity,False,DELTA TES,BILAN,,,moyen,
-109,"Actionnaires, capital souscrit-non appelé - المساهمين، رأس المال المكتتب به غير المدعو",Equity,False,DELTA TES,BILAN,,,faible,
-110,"Réserve légale - احتياطي قانوني",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-113,"Réserves statutaires ou contractuelles - التحفظات القانونية أو التعاقدية",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-114,"Réserves réglementées - الاحتياطيات المنظمة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-115,"Réserves libres - احتياطيات مجانية",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-116,"Autres réserves - تحفظات أخرى",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-120,"Report à nouveau (solde créditeur) - ترحيل (الرصيد الدائن)",Current Liabilities,False,DELTA TES,BILAN,,,élevé,
-129,"Report à nouveau (solde débiteur) - ترحيل (رصيد مدين)",Current Assets,False,DELTA TES,BILAN,,,moyen,
-130,"Résultat de l'exercice (bénéfice) - نتيجة السنة المالية (الربح)",Current Liabilities,False,DELTA TES,BILAN,,,élevé,
-139,"Résultat de l'exercice (perte) - نتيجة السنة المالية (الخسارة)",Current Liabilities,False,DELTA TES,BILAN,,,moyen,
-140,"Subventions d'équipement reçues - تم استلام منح المعدات",Current Liabilities,False,DELTA TES,BILAN,,,élevé,
-149,"Subventions d'équipement inscrites au compte de résultat - منح المعدات المسجلة في قائمة الدخل",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-150,"Plus-values à réinvestir - مكاسب رأس المال لإعادة الاستثمار",Current Liabilities,False,DELTA TES,BILAN,,,élevé,
-1500,"Plus-values de cession à réinvestir - الأرباح الرأسمالية من البيع لإعادة استثمارها",Current Liabilities,False,DELTA TES,BILAN,,,élevé,150
-1508,"Amortissement spécial de remploi - إهلاك إعادة الاستخدام الخاص",Current Liabilities,False,DELTA TES,BILAN,,,élevé,150
-151,"Écarts de réévaluation - فروق إعادة التقييم",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-152,"Provisions réglementées - أحكام منظمة",Current Liabilities,False,DELTA TES,BILAN,,,moyen,
-160,"Emprunts obligataires - السندات",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-162,"Emprunts auprès des établissements de crédit - القروض من مؤسسات الائتمان",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-165,"Dépôts et cautionnements reçus - الودائع والضمانات المستلمة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-167,"Avances de l'État - تتقدم الدولة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-168,"Autres emprunts et dettes assimilées - القروض الأخرى والديون المماثلة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-169,"Primes de remboursement des obligations - أقساط استرداد السندات",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-170,"Droit du concédant - حق المرخص",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-175,"Dettes rattachées à des participations (groupe) - الديون المرتبطة بالمشاركات (المجموعة)",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-178,"Dettes rattachées à des sociétés en participation - الديون المرتبطة بالمشاريع المشتركة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-190,"Provisions pour risques - أحكام المخاطر",Current Liabilities,False,DELTA TES,BILAN,,,élevé,
-1901,"Provisions pour litiges - أحكام التقاضي",Current Liabilities,False,DELTA TES,BILAN,,,élevé,190
-1902,"Provisions pour garanties données aux clients - أحكام الضمانات المقدمة للعملاء",Current Liabilities,True,DELTA TES,BILAN,,,élevé,190
-1903,"Provisions pour pertes sur marchés à terme - مخصصات الخسائر في أسواق العقود الآجلة",Current Liabilities,False,DELTA TES,BILAN,,,élevé,190
-1904,"Provisions pour amendes, doubles droits, pénalités - أحكام الغرامات والواجبات المزدوجة والعقوبات",Current Liabilities,False,DELTA TES,BILAN,,,élevé,190
-1905,"Provisions pour pertes de change - مخصصات خسائر الصرف",Current Liabilities,False,DELTA TES,BILAN,,,élevé,190
-194,"Provisions pour pensions et obligations similaires - أحكام المعاشات والالتزامات المماثلة",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-195,"Provisions pour impôts - أحكام الضرائب",Current Liabilities,True,DELTA TES,BILAN,,,faible,
-196,"Provisions pour renouvellement des immobilisations (entreprises concessionnaires) - أحكام تجديد الأصول الثابتة (شركات الامتياز)",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-197,"Provisions pour charges à répartir sur plusieurs exercices - مخصصات للنفقات التي يتم توزيعها على عدة سنوات مالية",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-200,"Frais d'établissement - رسوم التأسيس",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-2000,"Frais d'établissement (général) - رسوم التأسيس (عامة)",Non-current Assets,False,DELTA TES,BILAN,,,faible,200
-2001,"Frais relatifs au pacte social - التكاليف المتعلقة بالميثاق الاجتماعي",Non-current Assets,False,DELTA TES,BILAN,,,faible,200
-2003,"Frais d'émission des emprunts - تكاليف إصدار القرض",Non-current Assets,False,DELTA TES,BILAN,,,faible,200
-2004,"Frais d'acquisition des immobilisations - تكاليف اقتناء الأصول الثابتة",Non-current Assets,False,DELTA TES,BILAN,,,faible,200
-2005,"Frais exceptionnels à étaler sur plusieurs exercices - تكاليف استثنائية يتم توزيعها على عدة سنوات مالية",Non-current Assets,False,DELTA TES,BILAN,,,faible,200
-203,"Frais de recherche et de développement - تكاليف البحث والتطوير",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-205,"Valeurs incorporelles immobilisées - القيم غير الملموسة الثابتة",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-2050,"Concessions, brevets, licences, procédés, modèles, dessins - الامتيازات وبراءات الاختراع والتراخيص والعمليات والنماذج والتصاميم",Non-current Assets,False,DELTA TES,BILAN,,,faible,205
-2051,"Droit au bail - الحق في الإيجار",Non-current Assets,False,DELTA TES,BILAN,,,faible,205
-2052,"Fonds commercial - الصناديق التجارية",Non-current Assets,False,DELTA TES,BILAN,,,faible,205
-2058,"Autres immobilisations incorporelles - الأصول غير الملموسة الأخرى",Non-current Assets,False,DELTA TES,BILAN,,,faible,205
-210,"Terrains - أرض",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2100,"Terrains nus - أرض عارية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-2101,"Terrains de chantiers - مواقع البناء",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-2102,"Sous-sols et sur-sols - الطوابق السفلية والأراضي العلوية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-2103,"Terrains de gisement (carrières...) - أراضي الودائع (المحاجر ، إلخ)",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-2105,"Terrains d'exploitation agricole - أرض زراعية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-2106,"Terrains bâtis (ensemble industriels, administratifs, commerciaux...) - الأراضي المبنية (الصناعية، الإدارية، التجارية، الخ)",Non-current Assets,False,DELTA TES,BILAN,,,moyen,210
-211,"Agencements et aménagements des terrains - تخطيطات الأراضي وتخطيطاتها",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-212,"Constructions - المباني",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2120,"Bâtiments - المباني",Non-current Assets,False,DELTA TES,BILAN,,,moyen,212
-21200,"Bâtiments industriels - المباني الصناعية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2120
-21205,"Bâtiments administratifs et commerciaux - مباني إدارية وتجارية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2120
-21208,"Autres ensembles immobiliers - مجمعات عقارية أخرى",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2120
-2122,"Installations, agencements, aménagements des constructions - المنشآت والتجهيزات وتجهيزات المباني",Non-current Assets,False,DELTA TES,BILAN,,,moyen,212
-2125,"Ouvrages d'infrastructure (voies, barrages...) - أعمال البنية التحتية (الطرق والسدود وغيرها)",Non-current Assets,False,DELTA TES,BILAN,,,moyen,212
-213,"Installations complexes spécialisées - المنشآت المعقدة المتخصصة",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-214,"Matériel d'exploitation - معدات التشغيل",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-215,"Matériel de transport - معدات النقل",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-216,"Matériel de bureau et informatique - المعدات المكتبية وتكنولوجيا المعلومات",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-217,"Immobilisations animales (animaux de reproduction, de trait, laitiers...) - الأصول الحيوانية (التربية، الجر، حيوانات الألبان، إلخ.)",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-218,"Autres immobilisations corporelles - الأصول الملموسة الأخرى",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2180,"Mobilier de bureau - أثاث المكاتب",Non-current Assets,False,DELTA TES,BILAN,,,moyen,218
-2181,"Mobilier de logement - أثاث السكن",Non-current Assets,False,DELTA TES,BILAN,,,moyen,218
-2182,"Installations, agencements, aménagements - المرافق والتجهيزات والتجهيزات",Non-current Assets,False,DELTA TES,BILAN,,,moyen,218
-2183,"Emballages récupérables identifiables - عبوات قابلة للاسترداد يمكن تحديدها",Non-current Assets,False,DELTA TES,BILAN,,,moyen,218
-220,"Immobilisations mises en concession (par le concédant) - الأصول الثابتة الممنوحة (من قبل المانح)",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-225,"Immobilisations mises en concession (par le concessionnaire) - الأصول الثابتة الممنوحة (من قبل صاحب الامتياز)",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-229,"Droit du concédant (en nature) - حق المرخص (عينياً)",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-22905,"Provisions pour dépréciation du fonds commercial - أحكام انخفاض قيمة الشهرة",Non-current Assets,False,DELTA TES,BILAN,,,faible,229
-230,"Immobilisations corporelles en cours - الأصول الملموسة قيد التنفيذ",Current Assets,False,DELTA TES,BILAN,,,moyen,
-237,"Avances et acomptes versés sur immobilisations incorporelles - السلف والودائع المدفوعة على الأصول غير الملموسة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-238,"Avances et acomptes versés sur immobilisations corporelles - السلف والودائع المدفوعة على الأصول الملموسة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-260,"Prêts et avances consentis à long et moyen terme - القروض والسلفيات الممنوحة على المدى الطويل والمتوسط",Current Assets,False,DELTA TES,BILAN,,,moyen,
-264,"Créances sur clients (à long et moyen terme) - المستحقات من العملاء (طويلة ومتوسطة الأجل)",Current Assets,True,DELTA TES,BILAN,,,moyen,
-265,"Dépôts et cautionnements versés - الودائع والضمانات المدفوعة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-268,"Autres créances immobilisées - المستحقات الثابتة الأخرى",Current Assets,False,DELTA TES,BILAN,,,moyen,
-270,"Titres de participation - الأوراق المالية",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-272,"Titres immobilisés - الأوراق المالية المجمدة",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-275,"Créances rattachées à des participations (groupe) - المستحقات المرتبطة بالمشاركات (المجموعة)",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-278,"Créances rattachées à des sociétés en participation - الذمم المدينة المرتبطة بالمشاريع المشتركة",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-279,"Versements restant à effectuer sur titres de participation - المدفوعات المتبقية التي يتعين سدادها على الأوراق المالية",Non-current Assets,False,DELTA TES,BILAN,,,faible,
-2800,"Amortissements des frais d'établissement - إطفاء تكاليف التأسيس",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-28001,"Amortissements des frais relatifs au pacte social - استهلاك التكاليف المتعلقة بالميثاق الاجتماعي",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2800
-28003,"Amortissements des frais d'émission des emprunts - إطفاء تكاليف إصدار القرض",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2800
-28004,"Amortissements des frais d'acquisition des immobilisations - استهلاك تكاليف اقتناء الأصول الثابتة",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2800
-28005,"Amortissements des frais à étaler - إطفاء التكاليف التي سيتم توزيعها",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2800
-2803,"Amortissements des frais de recherche et de développement - إطفاء تكاليف البحث والتطوير",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2805,"Amortissements des valeurs incorporelles immobilisées - استهلاك الأصول غير الملموسة",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-28050,"Amortissements des concessions, brevets, licences - استهلاك الامتيازات وبراءات الاختراع والتراخيص",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2805
-28058,"Amortissements des autres immobilisations incorporelles - إطفاء الأصول غير الملموسة الأخرى",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2805
-28103,"Amortissements des terrains de gisement - انخفاض قيمة أراضي الودائع",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2811,"Amortissements des agencements et aménagements des terrains - استهلاك تركيبات الأراضي والتجهيزات",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2812,"Amortissements des constructions - استهلاك البناء",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-28120,"Amortissements des bâtiments - استهلاك البناء",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2812
-28122,"Amortissements des installations, agencements, aménagements des constructions - استهلاك المنشآت والتجهيزات والتجهيزات للمباني",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2812
-28125,"Amortissements des ouvrages d'infrastructure - إهتلاك أعمال البنية التحتية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2812
-2813,"Amortissements des installations complexes spécialisées - استهلاك المنشآت المعقدة المتخصصة",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2814,"Amortissements du matériel d'exploitation - استهلاك معدات التشغيل",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2815,"Amortissements du matériel de transport - استهلاك معدات النقل",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2816,"Amortissements du matériel de bureau et informatique - استهلاك المعدات المكتبية وتكنولوجيا المعلومات",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2817,"Amortissements des immobilisations animales - استهلاك الأصول الحيوانية",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2818,"Amortissements des autres immobilisations corporelles - استهلاك الأصول الملموسة الأخرى",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-28180,"Amortissements du mobilier de bureau - استهلاك الأثاث المكتبي",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2818
-28181,"Amortissements du mobilier de logement - استهلاك الأثاث المنزلي",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2818
-28182,"Amortissements des installations, agencements, aménagements - استهلاك المنشآت والتركيبات والتجهيزات",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2818
-28183,"Amortissements des emballages récupérables identifiables - استهلاك العبوات القابلة للاسترداد المحددة",Non-current Assets,False,DELTA TES,BILAN,,,moyen,2818
-282,"Amortissements des immobilisations mises en concession - استهلاك الأصول الثابتة الممنوحة بموجب الامتياز",Non-current Assets,False,DELTA TES,BILAN,,,moyen,
-2905,"Provisions pour dépréciation des valeurs incorporelles immobilisées - أحكام استهلاك الأصول غير الملموسة",Off-Balance Sheet,False,DELTA TES,BILAN,,,moyen,
-29050,"Provisions pour dépréciation des marques, procédés et valeurs similaires - أحكام استهلاك العلامات التجارية والعمليات والقيم المماثلة",Off-Balance Sheet,False,DELTA TES,BILAN,,,moyen,2905
-29051,"Provisions pour dépréciation du droit au bail - أحكام استهلاك حق الإيجار",Off-Balance Sheet,False,DELTA TES,BILAN,,,moyen,2905
-2910,"Provisions pour dépréciation des terrains - أحكام استهلاك الأراضي",Current Assets,False,DELTA TES,BILAN,,,moyen,
-29100,"Provisions pour dépréciation des terrains nus - أحكام استهلاك الأراضي العارية",Current Assets,False,DELTA TES,BILAN,,,moyen,2910
-29101,"Provisions pour dépréciation des terrains de chantiers - مخصصات استهلاك أرض موقع البناء",Current Assets,False,DELTA TES,BILAN,,,moyen,2910
-29102,"Provisions pour dépréciation des sous-sols et sur-sols - مخصصات استهلاك الطوابق السفلية والأراضي العلوية",Current Assets,False,DELTA TES,BILAN,,,moyen,2910
-29105,"Provisions pour dépréciation des terrains d'exploitation agricole - أحكام استهلاك الأراضي الزراعية",Current Assets,False,DELTA TES,BILAN,,,moyen,2910
-29106,"Provisions pour dépréciation des terrains bâtis - أحكام استهلاك الأراضي المبنية",Current Assets,False,DELTA TES,BILAN,,,moyen,2910
-293,"Provisions pour dépréciation des immobilisations en cours - مخصصات استهلاك الأصول قيد التنفيذ",Current Assets,False,DELTA TES,BILAN,,,moyen,
-2930,"Provisions pour dépréciation des immobilisations corporelles en cours - مخصصات استهلاك الأصول الثابتة الملموسة تحت التنفيذ",Current Assets,False,DELTA TES,BILAN,,,moyen,293
-296,"Provisions pour dépréciation des prêts et autres créances à long et moyen terme - مخصصات استهلاك القروض والذمم المدينة الأخرى طويلة ومتوسطة الأجل",Current Assets,False,DELTA TES,BILAN,,,moyen,
-2960,"Provisions pour dépréciation des prêts et avances consentis - مخصصات استهلاك القروض والسلفيات الممنوحة",Current Assets,False,DELTA TES,BILAN,,,moyen,296
-2964,"Provisions pour dépréciation des créances sur clients - مخصصات استهلاك ذمم العملاء",Current Assets,True,DELTA TES,BILAN,,,moyen,296
-2965,"Provisions pour dépréciation des dépôts et cautionnements versés - مخصصات استهلاك الودائع والضمانات المدفوعة",Current Assets,False,DELTA TES,BILAN,,,moyen,296
-2968,"Provisions pour dépréciation des autres créances immobilisées - مخصصات استهلاك الذمم المدينة الثابتة الأخرى",Current Assets,False,DELTA TES,BILAN,,,moyen,296
-297,"Provisions pour dépréciation des titres de participation et titres immobilisés - أحكام استهلاك الأوراق المالية والأوراق المالية المجمدة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-2970,"Provisions pour dépréciation des titres de participation - أحكام استهلاك الأوراق المالية",Current Assets,False,DELTA TES,BILAN,,,moyen,297
-2972,"Provisions pour dépréciation des titres immobilisés - أحكام استهلاك الأوراق المالية المجمدة",Current Assets,False,DELTA TES,BILAN,,,moyen,297
-2975,"Provisions pour dépréciation des créances rattachées à des participations - مخصصات استهلاك الذمم المدينة المرتبطة بالاستثمارات",Current Assets,False,DELTA TES,BILAN,,,moyen,297
-2978,"Provisions pour dépréciation des créances rattachées à des sociétés en participation - مخصصات استهلاك الذمم المدينة المرتبطة بالمشاريع المشتركة",Current Assets,False,DELTA TES,BILAN,,,moyen,297
-300,"Marchandises (ou groupe) A - البضائع (أو المجموعة) أ",Current Assets,False,DELTA TES,BILAN,,,moyen,
-301,"Marchandises (ou groupe) B - البضائع (أو المجموعة) ب",Current Assets,False,DELTA TES,BILAN,,,moyen,
-310,"Matières premières - مواد خام",Current Assets,False,DELTA TES,BILAN,,,moyen,
-312,"Matières consommables - المواد الاستهلاكية",Current Assets,False,DELTA TES,BILAN,,,moyen,
-3121,"Combustibles, carburants et lubrifiants - الوقود والوقود ومواد التشحيم",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3122,"Fournitures et matériaux d'entretien - لوازم ومواد الصيانة",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3123,"Fournitures d'atelier, d'usine et de magasin - لوازم الورش والمصانع والمخازن",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3124,"Petit outillage - أدوات صغيرة",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3125,"Produits d'entretien - منتجات الصيانة",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3126,"Fournitures de bureau et administratives - اللوازم المكتبية والإدارية",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-3128,"Autres matières et fournitures - مواد ولوازم أخرى",Current Assets,False,DELTA TES,BILAN,,,moyen,312
-320,"Emballages perdus - التعبئة والتغليف المفقودة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-325,"Emballages récupérables non identifiables - عبوات قابلة للاسترداد غير معروفة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-327,"Emballages à usage mixte - عبوة متعددة الاستخدامات",Current Assets,False,DELTA TES,BILAN,,,moyen,
-330,"Produits en cours - المنتجات الحالية",Current Assets,False,DELTA TES,BILAN,,,moyen,
-332,"Travaux en cours - العمل قيد التقدم",Current Assets,False,DELTA TES,BILAN,,,moyen,
-335,"Études en cours - الدراسات الحالية",Current Assets,False,DELTA TES,BILAN,,,moyen,
-337,"Prestations de services en cours - تقديم الخدمة الحالية",Current Assets,False,DELTA TES,BILAN,,,moyen,
-361,"Déchets - يضيع",Current Assets,False,DELTA TES,BILAN,,,moyen,
-365,"Rebuts - قصاصات",Current Assets,False,DELTA TES,BILAN,,,moyen,
-366,"Matières et produits de récupération - مواد ومنتجات الاسترداد",Current Assets,False,DELTA TES,BILAN,,,moyen,
-390,"Provisions pour dépréciation des stocks et des en-cours - مخصصات استهلاك الأسهم والأعمال الجارية",Off-Balance Sheet,False,DELTA TES,BILAN,,,moyen,
-391,"Provisions pour dépréciation des stocks de matières premières - أحكام استهلاك مخزون المواد الخام",Current Assets,False,DELTA TES,BILAN,,,moyen,
-392,"Provisions pour dépréciation des stocks d'emballages - أحكام استهلاك مخزونات التعبئة والتغليف",Current Assets,False,DELTA TES,BILAN,,,moyen,
-393,"Provisions pour dépréciation des en-cours - مخصصات استهلاك الأعمال تحت التنفيذ",Current Assets,False,DELTA TES,BILAN,,,moyen,
-394,"Provisions pour dépréciation des produits intermédiaires - أحكام استهلاك المنتجات الوسيطة",Current Assets,False,DELTA TES,BILAN,,,moyen,
-395,"Provisions pour dépréciation des produits finis - أحكام استهلاك المنتجات النهائية",Current Assets,False,DELTA TES,BILAN,,,moyen,
-400,"Fournisseurs - الموردين",Payable,True,DELTA TES,BILAN,,,faible,
-4000,"Fournisseurs ordinaires - الموردين العاديين",Payable,True,DELTA TES,BILAN,,,faible,400
-4003,"Fournisseurs sous-traitants - موردي المقاولين من الباطن",Payable,True,DELTA TES,BILAN,,,faible,400
-4004,"Fournisseurs de biens d'équipement - موردي السلع الرأسمالية",Payable,True,DELTA TES,BILAN,,,faible,400
-4005,"Fournisseurs, sociétés apparentées - الموردين والشركات ذات الصلة",Payable,True,DELTA TES,BILAN,,,faible,400
-4008,"Fournisseurs, retenues de garantie - الموردين، الاحتفاظ بالضمان",Payable,True,DELTA TES,BILAN,,,faible,400
-405,"Effets à payer - أوراق الدفع",Payable,True,DELTA TES,BILAN,,,faible,
-408,"Fournisseurs, factures non parvenues - الموردين، الفواتير لم تصل",Payable,True,DELTA TES,BILAN,,,faible,
-409,"Fournisseurs débiteurs - الموردين المدينين",Payable,True,DELTA TES,BILAN,,,faible,
-4090,"Fournisseurs, avances et acomptes versés - الموردين والسلف والودائع المدفوعة",Payable,False,DELTA TES,BILAN,,,faible,409
-4096,"Fournisseurs, créances pour emballages à rendre - الموردين، المستحقات للتغليف التي سيتم إرجاعها",Payable,True,DELTA TES,BILAN,,,faible,409
-4097,"Rabais, remises et ristournes à obtenir - الحسومات والحسومات والحسومات للحصول عليها",Payable,True,DELTA TES,BILAN,,,faible,409
-410,"Clients - عملاء",Receivable,True,DELTA TES,BILAN,,,faible,
-4100,"Clients ordinaires - العملاء العاديين",Receivable,True,DELTA TES,BILAN,,,faible,410
-4103,"Clients, État, collectivités publiques - العملاء، الدولة، السلطات العامة",Receivable,True,DELTA TES,BILAN,,,faible,410
-4105,"Clients, sociétés apparentées - العملاء والشركات ذات الصلة",Receivable,True,DELTA TES,BILAN,,,faible,410
-4108,"Clients, retenues de garantie - العملاء، الاحتفاظ بالضمان",Receivable,True,DELTA TES,BILAN,,,faible,410
-412,"Clients douteux ou litigieux - العملاء المشكوك فيهم أو المثيرون للجدل",Receivable,True,DELTA TES,BILAN,,,faible,
-415,"Effets à recevoir - أوراق القبض",Receivable,True,DELTA TES,BILAN,,,faible,
-417,"Créances sur travaux non encore facturés - المستحقات للعمل لم يتم إصدار فاتورة بها بعد",Receivable,True,DELTA TES,BILAN,,,faible,
-418,"Clients, factures à établir - العملاء، الفواتير التي سيتم إنشاؤها",Receivable,True,DELTA TES,BILAN,,,faible,
-419,"Clients créditeurs - عملاء الائتمان",Receivable,True,DELTA TES,BILAN,,,faible,
-4190,"Clients, avances et acomptes reçus - العملاء والسلف والودائع المستلمة",Receivable,True,DELTA TES,BILAN,,,faible,419
-4196,"Clients, dettes pour emballages consignés - العملاء، ديون التعبئة والتغليف القابلة للإرجاع",Receivable,True,DELTA TES,BILAN,,,faible,419
-4197,"RRR à accorder - سيتم منح RRR",Receivable,True,DELTA TES,BILAN,,,faible,419
-420,"Rémunérations dues au personnel - المكافآت المستحقة للموظفين",Payable,True,DELTA TES,BILAN,,,faible,
-422,"Organismes sociaux rattachés à l'entreprise - المنظمات الاجتماعية المرتبطة بالشركة",Payable,True,DELTA TES,BILAN,,,faible,
-425,"Avances et acomptes au personnel - السلف والودائع للموظفين",Payable,True,DELTA TES,BILAN,,,faible,
-426,"Dépôts du personnel - ودائع الموظفين",Payable,True,DELTA TES,BILAN,,,faible,
-427,"Oppositions - المعارضة",Payable,True,DELTA TES,BILAN,,,faible,
-428,"Dettes provisionnées pour congés à payer - الديون المنصوص عليها في الإجازة الواجب دفعها",Payable,True,DELTA TES,BILAN,,,faible,
-430,"Fonds de dotation et subventions à recevoir - أموال الأوقاف والمنح التي سيتم الحصول عليها",Receivable,True,DELTA TES,BILAN,,,faible,
-431,"Opérations particulières avec l'État - العمليات الخاصة مع الدولة",Receivable,True,DELTA TES,BILAN,,,faible,
-432,"Impôts sur les bénéfices (et IMF) - ضرائب الأرباح (وصندوق النقد الدولي)",Payable,True,DELTA TES,BILAN,,,faible,
-433,"Impôts recouvrables sur les tiers - الضرائب القابلة للاسترداد من أطراف ثالثة",Receivable,True,DELTA TES,BILAN,,,faible,
-434,"Impôts sur traitements et salaires (retenus) - الضرائب على الرواتب والأجور (محجوبة)",Payable,True,DELTA TES,BILAN,,,faible,
-435,"Taxe sur la valeur ajoutée (TVA) - ضريبة القيمة المضافة (VAT)",Payable,True,DELTA TES,BILAN,,,faible,
-4350,"État, TVA déductible - الدولة، ضريبة القيمة المضافة للخصم",Receivable,False,DELTA TES,BILAN,,,faible,435
-4355,"État, TVA à décaisser - الدولة، ضريبة القيمة المضافة التي يتعين دفعها",Payable,True,DELTA TES,BILAN,,,faible,435
-4357,"État, TVA collectée - الدولة، ضريبة القيمة المضافة التي تم جمعها",Payable,False,DELTA TES,BILAN,,,faible,435
-436,"Douanes et autres impôts et taxes - الجمارك والضرائب الأخرى",Payable,True,DELTA TES,BILAN,,,faible,
-437,"Obligations cautionnées - السندات المضمونة",Payable,True,DELTA TES,BILAN,,,faible,
-438,"Charges à payer et produits à recevoir - المصروفات المستحقة والإيرادات المستحقة القبض",Payable,True,DELTA TES,BILAN,,,faible,
-440,"Sécurité sociale - الضمان الاجتماعي",Payable,True,DELTA TES,BILAN,,,moyen,
-442,"Autres organismes sociaux - المنظمات الاجتماعية الأخرى",Payable,True,DELTA TES,BILAN,,,moyen,
-448,"Charges à payer (et produits à recevoir) - النفقات الواجب دفعها (والدخل الذي سيتم استلامه)",Payable,True,DELTA TES,BILAN,,,moyen,
-450,"Associés – comptes d'apport en société - الشركاء - حسابات مساهمة الشركة",Payable,True,DELTA TES,BILAN,,,élevé,
-451,"Associés – capital souscrit et appelé non versé - الشركاء – رأس المال المكتتب فيه وغير المدفوع",Receivable,True,DELTA TES,BILAN,,,élevé,
-452,"Associés – versements anticipés sur augmentation de capital - الشركاء – دفعات مقدمة على زيادة رأس المال",Receivable,True,DELTA TES,BILAN,,,élevé,
-453,"Actionnaires défaillants - المساهمين المتعثرين",Receivable,True,DELTA TES,BILAN,,,élevé,
-454,"Associés – capital à rembourser - الشركاء - رأس المال الذي سيتم سداده",Payable,True,DELTA TES,BILAN,,,élevé,
-455,"Associés – dividendes à payer - الشركاء – الأرباح المستحقة",Payable,True,DELTA TES,BILAN,,,élevé,
-456,"Comptes courants des associés - الحسابات الجارية للشركاء",Payable,True,DELTA TES,BILAN,,,élevé,
-457,"Comptes des sociétés du groupe - حسابات شركات المجموعة",Payable,True,DELTA TES,BILAN,,,élevé,
-458,"Associés – opérations en participation - الشركاء – المشاريع المشتركة",Payable,True,DELTA TES,BILAN,,,élevé,
-460,"Obligataires - السندات",Off-Balance Sheet,False,DELTA TES,BILAN,,,faible,
-462,"Débiteurs sur cession d'immobilisations - المدينون عند نقل الأصول الثابتة",Receivable,False,DELTA TES,BILAN,,,faible,
-464,"Autres comptes débiteurs ou créditeurs - حسابات أخرى مستحقة القبض أو مستحقة الدفع",Payable,False,DELTA TES,BILAN,,,faible,
-468,"Charges à payer et produits à recevoir - المصروفات المستحقة والإيرادات المستحقة القبض",Payable,False,DELTA TES,BILAN,,,faible,
-4686,"Intérêts courus et non échus sur emprunts et créditeurs - الفوائد المستحقة وغير المستحقة بعد على القروض والدائنين",Payable,False,DELTA TES,BILAN,,,faible,468
-4687,"Produits d'intérêts courus sur prêts - إيرادات الفوائد المستحقة على القروض",Receivable,False,DELTA TES,BILAN,,,faible,468
-4688,"Indemnités à recevoir pour sinistres - التعويضات التي سيتم الحصول عليها عن المطالبات",Receivable,False,DELTA TES,BILAN,,,faible,468
-480,"Charges constatées d'avance - النفقات المدفوعة مقدما",Prepayments,False,DELTA TES,BILAN,,,faible,
-481,"Produits constatés d'avance - الإيرادات المؤجلة",Payable,False,DELTA TES,BILAN,,,faible,
-484,"Différences de conversion – Actif - فروق التحويل – نشطة",Current Assets,False,DELTA TES,BILAN,,,faible,
-485,"Différences de conversion – Passif - فروق التحويل – سلبي",Current Liabilities,False,DELTA TES,BILAN,,,faible,
-486,"Comptes d'abonnement des charges et produits - حسابات الاشتراك في الرسوم والمنتجات",Prepayments,False,DELTA TES,BILAN,,,faible,
-488,"Comptes d'attente et à régulariser - الحسابات المعلقة والحسابات التي سيتم تسوية حساباتها",Prepayments,False,DELTA TES,BILAN,,,faible,
-491,"Provisions pour dépréciation des comptes clients - أحكام استهلاك حسابات العملاء",Off-Balance Sheet,True,DELTA TES,BILAN,,,élevé,
-495,"Provisions pour dépréciation des comptes d'associés - مخصصات استهلاك الحسابات الزميلة",Off-Balance Sheet,True,DELTA TES,BILAN,,,élevé,
-496,"Provisions pour dépréciation des débiteurs divers - مخصصات استهلاك المدينين المتنوعين",Off-Balance Sheet,False,DELTA TES,BILAN,,,élevé,
-520,"Actions - الإجراءات",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-525,"Autres titres conférant un droit de propriété - عناوين أخرى تمنح حق الملكية",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-526,"Obligations - السندات",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-527,"Bons du Trésor et bons de caisse - أذونات الخزينة والشهادات النقدية",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-528,"Autres valeurs mobilières - الأوراق المالية الأخرى",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-529,"Versements restant à effectuer sur valeurs mobilières - المدفوعات المتبقية التي يتعين سدادها على الأوراق المالية",Bank and Cash,False,DELTA TES,BILAN,,,moyen,
-540,"Chèques à encaisser - الشيكات نقدا",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-541,"Effets à l'encaissement - العناصر عند التجميع",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-542,"Effets à l'escompte - فواتير الخصم",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-547,"Coupons échus à l'encaissement - كوبونات مستحقة عند جمعها",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-550,"Banques - البنوك",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-554,"Chèques postaux - الشيكات البريدية",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-555,"Caisse du Trésor - صندوق الخزينة",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-557,"Agents de change - سماسرة الأوراق المالية",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-558,"Autres organismes financiers - المنظمات المالية الأخرى",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-559,"Concours bancaires courants - المسابقات المصرفية الحالية",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-560,"Caisse siège - المكتب الرئيسي",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-562,"Caisses succursales - المكاتب الفرعية",Bank and Cash,False,DELTA TES,BILAN,,,faible,
-580,"Virements de fonds - تحويلات الأموال",Current Assets,True,DELTA TES,BILAN,,,faible,
-586,"Achats comptant - المشتريات النقدية",Current Assets,True,DELTA TES,BILAN,,,faible,
-587,"Ventes comptant - المبيعات النقدية",Current Assets,True,DELTA TES,BILAN,,,faible,
-591,"Provisions pour dépréciation des prêts à court terme - مخصصات انخفاض قيمة القروض قصيرة الأجل",Off-Balance Sheet,False,DELTA TES,BILAN,,,faible,
-592,"Provisions pour dépréciation des valeurs mobilières - أحكام استهلاك الأوراق المالية",Off-Balance Sheet,False,DELTA TES,BILAN,,,faible,
-600,"Marchandises - بضائع",Expenses,False,DELTA TES,CPC,,,faible,
-601,"Matières premières et autres approvisionnements - المواد الخام واللوازم الأخرى",Expenses,False,DELTA TES,CPC,,,faible,
-6010,"Matières premières - مواد خام",Expenses,False,DELTA TES,CPC,,,faible,601
-6012,"Matières et fournitures consommables - المواد والمستلزمات الاستهلاكية",Expenses,False,DELTA TES,CPC,,,faible,601
-60120,"Matières consommables - المواد الاستهلاكية",Expenses,False,DELTA TES,CPC,,,faible,6012
-60121,"Combustibles, carburants et lubrifiants - الوقود والوقود ومواد التشحيم",Expenses,False,DELTA TES,CPC,,,faible,6012
-60122,"Fournitures et matériaux d'entretien - لوازم ومواد الصيانة",Expenses,False,DELTA TES,CPC,,,faible,6012
-60123,"Fournitures d'atelier, d'usine et de magasin - لوازم الورش والمصانع والمخازن",Expenses,False,DELTA TES,CPC,,,faible,6012
-60124,"Petit outillage - أدوات صغيرة",Expenses,False,DELTA TES,CPC,,,faible,6012
-60125,"Produits d'entretien - منتجات الصيانة",Expenses,False,DELTA TES,CPC,,,faible,6012
-60126,"Fournitures de bureau et administratives - اللوازم المكتبية والإدارية",Expenses,False,DELTA TES,CPC,,,faible,6012
-60128,"Autres matières et fournitures - مواد ولوازم أخرى",Expenses,False,DELTA TES,CPC,,,faible,6012
-602,"Emballages - التعبئة والتغليف",Expenses,False,DELTA TES,CPC,,,faible,
-6020,"Emballages perdus - التعبئة والتغليف المفقودة",Expenses,False,DELTA TES,CPC,,,faible,602
-6025,"Emballages récupérables non identifiables - عبوات قابلة للاسترداد غير معروفة",Expenses,False,DELTA TES,CPC,,,faible,602
-6027,"Emballages à usage mixte - عبوة متعددة الاستخدامات",Expenses,False,DELTA TES,CPC,,,faible,602
-603,"Variation de stocks - تباين المخزون",Expenses,False,DELTA TES,CPC,,,moyen,
-6030,"Variation de stocks de marchandises - التغير في المخزون السلعي",Expenses,False,DELTA TES,CPC,,,moyen,603
-6031,"Variation de stocks de matières premières - التغير في مخزون المواد الخام",Expenses,False,DELTA TES,CPC,,,moyen,603
-6032,"Variation de stocks d'emballages - التباين في مخزونات التعبئة والتغليف",Expenses,False,DELTA TES,CPC,,,moyen,603
-606,"Achats d'approvisionnements non stockés - شراء الإمدادات غير المخزنة",Expenses,False,DELTA TES,CPC,,,faible,
-6060,"Fournitures non stockables (eau, énergie) - الإمدادات غير القابلة للتخزين (المياه والطاقة)",Expenses,False,DELTA TES,CPC,,,faible,606
-6061,"Combustibles, carburants et lubrifiants - الوقود والوقود ومواد التشحيم",Expenses,False,DELTA TES,CPC,,,faible,606
-6062,"Fournitures et matériaux d'entretien - لوازم ومواد الصيانة",Expenses,False,DELTA TES,CPC,,,faible,606
-6063,"Fournitures d'atelier, d'usine et de magasin - لوازم الورش والمصانع والمخازن",Expenses,False,DELTA TES,CPC,,,faible,606
-6064,"Petits outillages - أدوات صغيرة",Expenses,False,DELTA TES,CPC,,,faible,606
-6065,"Produits d'entretien - منتجات الصيانة",Expenses,False,DELTA TES,CPC,,,faible,606
-6066,"Fournitures de bureau et administratives - اللوازم المكتبية والإدارية",Expenses,False,DELTA TES,CPC,,,faible,606
-6067,"Vêtements de travail - ملابس العمل",Expenses,False,DELTA TES,CPC,,,faible,606
-6068,"Autres matières et fournitures - مواد ولوازم أخرى",Expenses,False,DELTA TES,CPC,,,faible,606
-610,"Sous-traitance générale - المقاولات العامة من الباطن",Expenses,False,DELTA TES,CPC,,,moyen,
-620,"Locations et charges locatives - الإيجارات ورسوم الإيجار",Expenses,False,DELTA TES,CPC,,,moyen,
-6200,"Locations mobilières et immobilières - تأجير المنقولات والعقارات",Expenses,False,DELTA TES,CPC,,,moyen,620
-6202,"Redevances de crédit-bail - رسوم التأجير",Expenses,False,DELTA TES,CPC,,,moyen,620
-6203,"Malis sur emballages restitués - Malis على العبوة المرتجعة",Expenses,False,DELTA TES,CPC,,,moyen,620
-621,"Travaux d'entretien et de réparation - أعمال الصيانة والإصلاح",Expenses,False,DELTA TES,CPC,,,moyen,
-623,"Primes d'assurance - أقساط التأمين",Expenses,False,DELTA TES,CPC,,,faible,
-6230,"Multirisque - متعدد المخاطر",Expenses,False,DELTA TES,CPC,,,faible,623
-6234,"Assurances transport - تأمين النقل",Expenses,False,DELTA TES,CPC,,,faible,623
-6238,"Autres risques - مخاطر أخرى",Expenses,False,DELTA TES,CPC,,,faible,623
-624,"Études et recherches - الدراسات والأبحاث",Expenses,False,DELTA TES,CPC,,,faible,
-625,"Documentation générale et technique - الوثائق العامة والفنية",Expenses,False,DELTA TES,CPC,,,faible,
-626,"Frais de colloques, séminaires, conférences - رسوم المؤتمرات والندوات والمؤتمرات",Expenses,False,DELTA TES,CPC,,,faible,
-630,"Transports - مواصلات",Expenses,False,DELTA TES,CPC,,,moyen,
-6300,"Transports sur achats - النقل على المشتريات",Expenses,False,DELTA TES,CPC,,,moyen,630
-6301,"Transports sur ventes - النقل على المبيعات",Expenses,False,DELTA TES,CPC,,,moyen,630
-6302,"Transports entre établissements - النقل بين المنشآت",Expenses,False,DELTA TES,CPC,,,moyen,630
-6305,"Transports collectifs du personnel - النقل الجماعي للموظفين",Expenses,True,DELTA TES,CPC,,,moyen,630
-6308,"Autres frais de transport - تكاليف النقل الأخرى",Expenses,False,DELTA TES,CPC,,,moyen,630
-631,"Déplacements, missions, réceptions - السفر والبعثات وحفلات الاستقبال",Expenses,False,DELTA TES,CPC,,,faible,
-6310,"Voyages et déplacements - السفر والسفر",Expenses,False,DELTA TES,CPC,,,faible,631
-6315,"Missions - البعثات",Expenses,False,DELTA TES,CPC,,,faible,631
-6317,"Réceptions - حفلات الاستقبال",Expenses,False,DELTA TES,CPC,,,faible,631
-632,"Frais postaux et télécommunications (streaming TVA 16%) - تكاليف البريد والاتصالات (البث المباشر ضريبة القيمة المضافة 16%)",Expenses,False,DELTA TES,CPC,,,moyen,
-633,"Rémunérations d'intermédiaires et honoraires - أجور ورسوم الوساطة",Expenses,False,DELTA TES,CPC,,,élevé,
-6330,"Personnel intérimaire - موظفين مؤقتين",Expenses,True,DELTA TES,CPC,,,élevé,633
-6331,"Honoraires - مصاريف",Expenses,False,DELTA TES,CPC,,,élevé,633
-6332,"Frais d'actes et de contentieux - تكاليف الأفعال والتقاضي",Expenses,False,DELTA TES,CPC,,,élevé,633
-6333,"Traitement automatique des informations - المعالجة التلقائية للمعلومات",Expenses,False,DELTA TES,CPC,,,élevé,633
-6334,"Commissions et courtages - العمولات والوساطة",Expenses,False,DELTA TES,CPC,,,élevé,633
-6338,"Divers - متنوع",Expenses,False,DELTA TES,CPC,,,élevé,633
-634,"Publicité et propagande - الإعلان والدعاية",Expenses,False,DELTA TES,CPC,,,faible,
-6341,"Services de publicité en ligne - خدمات الإعلان عبر الإنترنت",Expenses,False,DELTA TES,CPC,,,élevé,634
-6342,"Services de cloud computing (SaaS, hébergement, stockage) - خدمات الحوسبة السحابية (SaaS، الاستضافة، التخزين)",Expenses,False,DELTA TES,CPC,,,élevé,634
-6343,"Services d'intermédiation par plateformes numériques - خدمات الوساطة عبر المنصات الرقمية",Expenses,False,DELTA TES,CPC,,,élevé,634
-6344,"Services d'intelligence artificielle et d'assistance automatisée - خدمات الذكاء الاصطناعي والمساعدة الآلية",Expenses,False,DELTA TES,CPC,,,élevé,634
-635,"Services bancaires - الخدمات المصرفية",Expenses,False,DELTA TES,CPC,,,moyen,
-6350,"Commissions sur ouverture de crédit - عمولات على فتح الائتمان",Expenses,False,DELTA TES,CPC,,,moyen,635
-6351,"Frais de tenue de compte - رسوم صيانة الحساب",Expenses,False,DELTA TES,CPC,,,moyen,635
-6354,"Frais sur effets - رسوم على العناصر",Expenses,False,DELTA TES,CPC,,,moyen,635
-6355,"Frais sur titres - رسوم الأوراق المالية",Expenses,False,DELTA TES,CPC,,,moyen,635
-6356,"Locations de coffres - الإيجارات الآمنة",Expenses,False,DELTA TES,CPC,,,moyen,635
-637,"Quote-part des frais du siège à l'étranger - حصة تكاليف المكتب الرئيسي في الخارج",Expenses,False,DELTA TES,CPC,,,élevé,
-638,"Charges diverses - رسوم متنوعة",Expenses,False,DELTA TES,CPC,,,faible,
-6381,"Frais de vérification NIF fournisseurs - رسوم التحقق من المعرف الضريبي للموردين",Expenses,False,DELTA TES,CPC,,,faible,638
-640,"Fermages et revenus de la terre - إيجارات الأراضي والدخل",Expenses,False,DELTA TES,CPC,,,faible,
-641,"Redevances pour concessions, brevets, licences - الإتاوات مقابل الامتيازات وبراءات الاختراع والتراخيص",Expenses,False,DELTA TES,CPC,,,élevé,
-642,"RRR accordés - تم منح RRR",Expenses,False,DELTA TES,CPC,,,faible,
-643,"Jetons de présence - رموز الحضور",Expenses,False,DELTA TES,CPC,,,élevé,
-645,"Dons et libéralités - التبرعات والهدايا",Expenses,False,DELTA TES,CPC,,,moyen,
-0646,"Créances irrécouvrables - الديون المعدومة",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,
-0647,"Amendes pénales - الغرامات الجنائية",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,
-06471,"Amende pour absence de compte bancaire dédié (Art.L.16 bis) - غرامة عدم وجود حساب بنكي مخصص (المادة ل.16 مكرر)",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,(0)647
-0648,"Autres charges et pertes exceptionnelles - الرسوم والخسائر الاستثنائية الأخرى",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-06480,"Pertes d'actif non immobilisé - خسائر الأصول غير المرسملة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)648
-06481,"Pertes sur actif immobilisé - الخسائر على الأصول الثابتة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)648
-06482,"Lots - الكثير",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)648
-06483,"Malis provenant de clauses d'indexation - الخسائر الناجمة عن بنود الفهرسة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)648
-06484,"Malis provenant du rachat d'actions - الخسائر من إعادة شراء الأسهم",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)648
-650,"Rémunérations du personnel - رواتب الموظفين",Expenses,True,DELTA TES,CPC,,,élevé,
-6500,"Salaires, appointements, commissions de base - الرواتب، الرواتب، العمولات الأساسية",Expenses,False,DELTA TES,CPC,,,élevé,650
-6501,"Main-d'œuvre occasionnelle - عمالة عارضة",Expenses,False,DELTA TES,CPC,,,élevé,650
-6503,"Heures supplémentaires - متأخر , بعد فوات الوقت",Expenses,False,DELTA TES,CPC,,,élevé,650
-6505,"Congés payés - إجازة مدفوعة الأجر",Expenses,False,DELTA TES,CPC,,,élevé,650
-6506,"Primes et gratifications - المكافآت والمكافآت",Expenses,False,DELTA TES,CPC,,,élevé,650
-6507,"Indemnités de préavis et licenciement - إشعار الدفع والفصل",Expenses,False,DELTA TES,CPC,,,élevé,650
-6508,"Indemnités et avantages divers en espèces - البدلات والمزايا النقدية المتنوعة",Expenses,False,DELTA TES,CPC,,,élevé,650
-651,"Rémunération de l'exploitant - مكافأة المشغل",Expenses,False,DELTA TES,CPC,,,élevé,
-652,"Charges sociales - الرسوم الاجتماعية",Expenses,False,DELTA TES,CPC,,,élevé,
-6520,"Cotisations de sécurité sociale - مساهمات الضمان الاجتماعي",Expenses,False,DELTA TES,CPC,,,élevé,652
-6525,"Cotisations aux caisses de retraite - مساهمات صندوق التقاعد",Expenses,False,DELTA TES,CPC,,,élevé,652
-6527,"Prestations directes - familiales - retraite",Expenses,False,DELTA TES,CPC,,,élevé,652
-654,"Cotisations sociales personnelles de l'exploitant - المساهمات الاجتماعية الشخصية للمشغل",Expenses,True,DELTA TES,CPC,,,faible,
-655,"Autres charges sociales - رسوم اجتماعية أخرى",Expenses,False,DELTA TES,CPC,,,faible,
-6550,"Versements aux œuvres sociales - المدفوعات للأعمال الاجتماعية",Expenses,False,DELTA TES,CPC,,,faible,655
-6551,"Médecine du travail - الطب المهني",Expenses,False,DELTA TES,CPC,,,faible,655
-6552,"Soins médicaux et pharmacie - الرعاية الطبية والصيدلة",Expenses,False,DELTA TES,CPC,,,faible,655
-656,"Frais de formation professionnelle - تكاليف التدريب المهني",Expenses,False,DELTA TES,CPC,,,faible,
-0657,"Avantages en nature - فوائد عينية",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,
-660,"Impôts directs et taxes assimilées - الضرائب المباشرة والضرائب المماثلة",Expenses,True,DELTA TES,CPC,,,moyen,
-6600,"Impôts fonciers - الضرائب العقارية",Expenses,True,DELTA TES,CPC,,,moyen,660
-6601,"Patente et droit de licence - رسوم براءات الاختراع والترخيص",Expenses,False,DELTA TES,CPC,,,moyen,660
-6602,"Taxe sur les véhicules - ضريبة المركبات",Expenses,False,DELTA TES,CPC,,,moyen,660
-6605,"Taxe d'apprentissage - ضريبة التلمذة الصناعية",Expenses,False,DELTA TES,CPC,,,moyen,660
-6606,"Impôts régionaux - الضرائب الإقليمية",Expenses,True,DELTA TES,CPC,,,moyen,660
-6607,"Taxe sur le bétail - ضريبة الثروة الحيوانية",Expenses,False,DELTA TES,CPC,,,moyen,660
-661,"Taxes et impôts indirects - الضرائب والضرائب غير المباشرة",Expenses,True,DELTA TES,CPC,,,moyen,
-6610,"Taxes sur le chiffre d'affaires - ضرائب حجم الأعمال",Expenses,False,DELTA TES,CPC,,,moyen,661
-6611,"Taxes de consommation - ضرائب الاستهلاك",Expenses,False,DELTA TES,CPC,,,moyen,661
-6618,"Autres impôts indirects - الضرائب غير المباشرة الأخرى",Expenses,True,DELTA TES,CPC,,,moyen,661
-662,"Enregistrement et timbre - التسجيل والختم",Expenses,False,DELTA TES,CPC,,,faible,
-6620,"Droits d'enregistrement - حقوق التسجيل",Expenses,False,DELTA TES,CPC,,,faible,662
-6621,"Droits de timbre - رسوم الطوابع",Expenses,False,DELTA TES,CPC,,,faible,662
-6628,"Autres droits - حقوق أخرى",Expenses,False,DELTA TES,CPC,,,faible,662
-663,"Droits de douane - الرسوم الجمركية",Expenses,False,DELTA TES,CPC,,,faible,
-6630,"Droits de douane à l'importation - الرسوم الجمركية على الواردات",Expenses,False,DELTA TES,CPC,,,faible,663
-6631,"Droits de douane à l'exportation - الرسوم الجمركية على الصادرات",Expenses,False,DELTA TES,CPC,,,faible,663
-664,"Impôts dans le cadre d'organismes africains - الضرائب في إطار المنظمات الأفريقية",Expenses,True,DELTA TES,CPC,,,faible,
-665,"Impôts internationaux - الضرائب الدولية",Expenses,True,DELTA TES,CPC,,,faible,
-666,"Impôts exigibles à l'étranger - الضرائب المستحقة في الخارج",Expenses,True,DELTA TES,CPC,,,faible,
-0667,"Pénalités et amendes fiscales - العقوبات الضريبية والغرامات",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,
-670,"Intérêts des emprunts - الفوائد على القروض",Expenses,False,DELTA TES,CPC,,,élevé,
-672,"Intérêts des comptes courants - الفوائد على الحسابات الجارية",Expenses,False,DELTA TES,CPC,,,faible,
-673,"Intérêts bancaires - الفائدة البنكية",Expenses,False,DELTA TES,CPC,,,faible,
-674,"Intérêts des obligations cautionnées - الفوائد على السندات المضمونة",Expenses,False,DELTA TES,CPC,,,faible,
-676,"Escomptes accordés - الخصومات الممنوحة",Expenses,False,DELTA TES,CPC,,,faible,
-0678,"Pertes de change - خسائر الصرف",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-680,"Dotations aux amortissements - رسوم الاستهلاك",Expenses,False,DELTA TES,CPC,,,élevé,
-685,"Dotations aux provisions pour dépréciation - مخصصات مخصصات الاستهلاك",Expenses,False,DELTA TES,CPC,,,élevé,
-686,"Dotations aux provisions réglementées - المخصصات للأحكام المنظمة",Expenses,False,DELTA TES,CPC,,,moyen,
-687,"Dotations aux provisions pour risques - مخصصات مخصصات المخاطر",Expenses,False,DELTA TES,CPC,,,élevé,
-700,"Ventes de marchandises - مبيعات البضائع",Income,False,DELTA TES,CPC,,,faible,
-7001,"Ventes de marchandises exonérées de TVA - مبيعات السلع المعفاة من ضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,700
-70011,"Ventes exonérées à l'intérieur - إعفاء المبيعات الداخلية",Income,False,DELTA TES,CPC,,,faible,7001
-70012,"Exportations de produits exonérés - صادرات المنتجات المعفاة",Income,False,DELTA TES,CPC,,,faible,7001
-70013,"Exportations de produits imposables - صادرات المنتجات الخاضعة للضريبة",Income,False,DELTA TES,CPC,,,faible,7001
-7002,"Ventes soumises à la TVA - المبيعات تخضع لضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,700
-70021,"Ventes à taux réduit - انخفاض معدل المبيعات",Income,False,DELTA TES,CPC,,,faible,7002
-70022,"Ventes à taux normal - مبيعات المعدل الطبيعي",Income,False,DELTA TES,CPC,,,faible,7002
-701,"Production vendue - بيع الإنتاج",Income,False,DELTA TES,CPC,,,faible,
-7010,"Production de biens - إنتاج البضائع",Income,False,DELTA TES,CPC,,,faible,701
-70101,"Production de biens exonérés de TVA - إنتاج السلع المعفاة من ضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7010
-701011,"Production de biens exonérés à l'intérieur - الإنتاج المحلي من السلع المعفاة",Income,False,DELTA TES,CPC,,,faible,70101
-701012,"Exportations de produits exonérés - صادرات المنتجات المعفاة",Income,False,DELTA TES,CPC,,,faible,70101
-701013,"Exportations de produits imposables - صادرات المنتجات الخاضعة للضريبة",Income,False,DELTA TES,CPC,,,faible,70101
-70102,"Production de biens soumis à TVA - إنتاج السلع الخاضعة لضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7010
-701021,"Production de biens à taux réduit - إنتاج السلع بأسعار مخفضة",Income,False,DELTA TES,CPC,,,faible,70102
-701022,"Production de biens à taux normal - إنتاج السلع بالمعدل الطبيعي",Income,False,DELTA TES,CPC,,,faible,70102
-7012,"Travaux - يعمل",Income,False,DELTA TES,CPC,,,faible,701
-70121,"Travaux exonérés de TVA - الأعمال المعفاة من ضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7012
-701211,"Travaux exonérés à l'intérieur - إعفاء العمل الداخلي",Income,False,DELTA TES,CPC,,,faible,70121
-701212,"Exportations de travaux exonérés - صادرات الأعمال المعفاة",Income,False,DELTA TES,CPC,,,faible,70121
-701213,"Exportations de travaux imposables - صادرات العمل الخاضع للضريبة",Income,False,DELTA TES,CPC,,,faible,70121
-70122,"Travaux soumis à TVA - العمل خاضع لضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7012
-701221,"Travaux à taux réduit - انخفاض معدل العمل",Income,False,DELTA TES,CPC,,,faible,70122
-701222,"Travaux à taux normal - العمل بمعدل عادي",Income,False,DELTA TES,CPC,,,faible,70122
-7015,"Études - دراسات",Income,False,DELTA TES,CPC,,,faible,701
-70151,"Études exonérées de TVA - الدراسات المعفاة من ضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7015
-701511,"Études exonérées à l'intérieur - إعفاء الدراسات داخل",Income,False,DELTA TES,CPC,,,faible,70151
-701512,"Exportations d'études exonérées - صادرات الدراسات المعفاة",Income,False,DELTA TES,CPC,,,faible,70151
-701513,"Exportations d'études imposables - صادرات الدراسات الخاضعة للضريبة",Income,False,DELTA TES,CPC,,,faible,70151
-70152,"Études soumises à TVA - الدراسات الخاضعة لضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7015
-701521,"Études à taux réduit - دراسات بمعدلات مخفضة",Income,False,DELTA TES,CPC,,,faible,70152
-701522,"Études à taux normal - دراسات المعدل الطبيعي",Income,False,DELTA TES,CPC,,,faible,70152
-7017,"Prestations de services - خدمات",Income,False,DELTA TES,CPC,,,faible,701
-70171,"Prestations exonérées de TVA - الخدمات المعفاة من ضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7017
-701711,"Prestations exonérées à l'intérieur - الخدمات المعفاة داخل",Income,False,DELTA TES,CPC,,,faible,70171
-701712,"Exportations de prestations exonérées - صادرات الخدمات المعفاة",Income,False,DELTA TES,CPC,,,faible,70171
-701713,"Exportations de prestations imposables - صادرات الخدمات الخاضعة للضريبة",Income,False,DELTA TES,CPC,,,faible,70171
-70172,"Prestations soumises à TVA - الخدمات الخاضعة لضريبة القيمة المضافة",Income,False,DELTA TES,CPC,,,faible,7017
-701721,"Prestations à taux réduit - فوائد معدل مخفض",Income,False,DELTA TES,CPC,,,faible,70172
-701722,"Prestations à taux normal - فوائد المعدل الطبيعي",Income,False,DELTA TES,CPC,,,faible,70172
-706,"Produits des activités annexes - الدخل من الأنشطة المساعدة",Income,False,DELTA TES,CPC,,,faible,
-7060,"Services exploités dans l'intérêt du personnel - الخدمات تعمل لصالح الموظفين",Income,True,DELTA TES,CPC,,,faible,706
-7061,"Commissions et courtages - العمولات والوساطة",Income,False,DELTA TES,CPC,,,faible,706
-7062,"Locations diverses - الإيجارات المختلفة",Income,False,DELTA TES,CPC,,,faible,706
-7063,"Bonis sur reprises d'emballages - مكافأة على عوائد التعبئة والتغليف",Income,False,DELTA TES,CPC,,,faible,706
-7064,"Ports facturés aux clients - الشحن مكلف للعملاء",Income,True,DELTA TES,CPC,,,faible,706
-7065,"Ventes d'emballages récupérables - مبيعات العبوات القابلة للاسترداد",Income,False,DELTA TES,CPC,,,faible,706
-70650,"Ventes d'emballages achetés - مبيعات العبوات المشتراة",Income,False,DELTA TES,CPC,,,faible,7065
-70651,"Ventes d'emballages produits - مبيعات تغليف المنتجات",Income,False,DELTA TES,CPC,,,faible,7065
-7068,"Autres produits des activités annexes - إيرادات أخرى من الأنشطة ذات الصلة",Income,False,DELTA TES,CPC,,,faible,706
-713,"Variation des en-cours - الاختلاف في العمل الجاري",Income,False,DELTA TES,CPC,,,moyen,
-7130,"Produits en cours - المنتجات الحالية",Income,False,DELTA TES,CPC,,,moyen,713
-7132,"Travaux en cours - العمل قيد التقدم",Income,False,DELTA TES,CPC,,,moyen,713
-7135,"Études en cours - الدراسات الحالية",Income,False,DELTA TES,CPC,,,moyen,713
-7137,"Prestations en cours - الخدمات الحالية",Income,False,DELTA TES,CPC,,,moyen,713
-714,"Variation des produits intermédiaires - تنوع المنتجات الوسيطة",Income,False,DELTA TES,CPC,,,faible,
-715,"Variation des produits finis - الاختلاف في المنتجات النهائية",Income,False,DELTA TES,CPC,,,faible,
-716,"Variation des produits résiduels - التباين في المنتجات المتبقية",Income,False,DELTA TES,CPC,,,faible,
-722,"Production immobilisée - الإنتاج المعطل",Income,False,DELTA TES,CPC,,,élevé,
-723,"Production auto-consommée - إنتاج الاستهلاك الذاتي",Income,False,DELTA TES,CPC,,,faible,
-726,"Services rendus par l'entreprise pour elle-même - الخدمات التي تقدمها الشركة لنفسها",Income,False,DELTA TES,CPC,,,faible,
-740,"Fermages et métayages - المستأجرين والمشاركة",Income,False,DELTA TES,CPC,,,moyen,
-741,"Redevances - الإتاوات",Income,False,DELTA TES,CPC,,,faible,
-742,"RRR obtenus - تم الحصول على RRR",Income,False,DELTA TES,CPC,,,faible,
-743,"Jetons de présence et rémunérations d'administrateurs - أتعاب أعضاء مجلس الإدارة ومكافآت أعضاء مجلس الإدارة",Income,False,DELTA TES,CPC,,,faible,
-744,"Subventions d'équipement virées au résultat - تحويل إعانات المعدات إلى الدخل",Income,False,DELTA TES,CPC,,,moyen,
-745,"Cotisations et dons reçus - المساهمات والتبرعات الواردة",Income,False,DELTA TES,CPC,,,faible,
-0746,"Rentrée des créances amorties - إعادة المستحقات المطفأة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-0747,"Dégrèvements d'impôts - الإعفاءات الضريبية",Off-Balance Sheet,True,DELTA TES,CPC,,,moyen,
-0748,"Autres produits exceptionnels - منتجات استثنائية أخرى",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-07482,"Lots - الكثير",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)748
-07483,"Bonis d'indexation - مكافأة الفهرسة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)748
-07484,"Bonis de rachat d'actions - مكافأة إعادة شراء الأسهم",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)748
-076,"Subventions d'équilibre - موازنة المنح",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-770,"Revenus des prêts - دخل القرض",Income,False,DELTA TES,CPC,,,faible,
-771,"Revenus des titres - دخل الأوراق المالية",Income,False,DELTA TES,CPC,,,moyen,
-772,"Revenus des comptes courants - دخل الحساب الجاري",Income,False,DELTA TES,CPC,,,moyen,
-776,"Escomptes obtenus - تم الحصول على الخصومات",Income,False,DELTA TES,CPC,,,faible,
-0778,"Gains de change - مكاسب الصرف",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-078,"Reprises sur amortissements et provisions - عكس الاستهلاك والمخصصات",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-0780,"Reprises sur amortissements - عكسات الاستهلاك",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)78
-0785,"Reprises sur provisions pour dépréciation - عكس مخصصات الاستهلاك",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)78
-0787,"Reprises sur provisions pour risques - عكس مخصصات المخاطر",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,(0)78
-079,"Frais à immobiliser ou à transférer - المصروفات المراد رسملتها أو تحويلها",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-0791,"Frais à immobiliser - التكاليف المراد رسملتها",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,(0)79
-0792,"Frais à transférer - رسوم التحويل",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,(0)79
-07920,"Charges imputables à des tiers - الرسوم المنسوبة إلى أطراف ثالثة",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,(0)792
-07921,"Frais à transférer aux comptes de cession - الرسوم الواجب تحويلها إلى حسابات التحويل",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,(0)792
-07922,"Avantages en nature - فوائد عينية",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,(0)792
-82,"Résultat d'exploitation - الربح التشغيلي",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-082,"Résultat hors exploitation - نتيجة غير التشغيل",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-83,"Résultat d'opérations particulières - نتيجة عمليات معينة",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-84,"Résultat de cession d'actifs - نتيجة التخلص من الأصول",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-840,"Plus-values de cession - مكاسب رأس المال للبيع",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,84
-849,"Moins-values de cession - خسائر رأس المال للبيع",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,84
-85,"Résultat net avant impôt - صافي الربح قبل الضريبة",Off-Balance Sheet,False,DELTA TES,CPC,,,faible,
-855,"Réintégration des plus-values à réinvestir - إعادة دمج مكاسب رأس المال لإعادة استثمارها",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,85
-859,"Engagement de réinvestir - الالتزام بإعادة الاستثمار",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,85
-86,"Impôt sur le résultat - ضريبة الدخل",Off-Balance Sheet,False,DELTA TES,CPC,,,élevé,
-87,"Résultat net de la période - صافي الدخل للفترة",Off-Balance Sheet,False,DELTA TES,CPC,,,moyen,
-903,"Stocks réfléchis - أسهم مدروسة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-904,"Achats réfléchis - مشتريات مدروسة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-906,"Charges réfléchies - الأحمال المنعكسة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-907,"Produits réfléchis - منتجات مدروسة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-908,"Résultats réfléchis - نتائج مدروسة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-910,"Reclassement des charges - إعادة تصنيف الرسوم",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-919,"Reclassement des produits - إعادة تصنيف المنتجات",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-920,"Centres d'administration - مراكز الإدارة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-924,"Centres d'approvisionnement - مراكز التوريد",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-925,"Centres de production - مراكز الإنتاج",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-927,"Centres de distribution - مراكز التوزيع",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-928,"Centres d'activités non professionnelles - مراكز الأنشطة غير المهنية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-940,"Inventaire permanent – Marchandises - المخزون الدائم – البضائع",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-941,"Inventaire permanent – Matières - المخزون الدائم – المواد",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-942,"Inventaire permanent – Emballages - المخزون الدائم – التعبئة والتغليف",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-943,"Inventaire permanent – En-cours - المخزون الدائم – قيد التقدم",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-944,"Inventaire permanent – Produits intermédiaires - المخزون الدائم – المنتجات الوسيطة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-945,"Inventaire permanent – Produits finis - المخزون الدائم – المنتجات النهائية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-946,"Inventaire permanent – Produits résiduels - المخزون الدائم – المنتجات المتبقية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-949,"Provisions pour dépréciation - أحكام الاستهلاك",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-960,"Écarts sur matières - الفروق المادية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-963,"Écarts sur main-d'œuvre - الفروق العمالية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-966,"Écarts sur autres charges - الفروق في الرسوم الأخرى",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-968,"Écarts sur frais de centres - فروق رسوم المركز",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-970,"Différences d'incorporation – Matières - الاختلافات في التأسيس - المواد",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-971,"Différences sur amortissements - الاختلافات في الاستهلاك",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-972,"Éléments supplétifs - عناصر إضافية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-974,"Différences d'inventaire - اختلافات المخزون",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-975,"Différences sur coûts de cession - الاختلافات في تكاليف النقل",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-976,"Différences sur niveau d'activité - الاختلافات في مستوى النشاط",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-977,"Produits non incorporés - منتجات غير مدمجة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-978,"Différences sur résultats - الاختلافات في النتائج",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-981,"Résultats analytiques - النتائج التحليلية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-986,"Report des écarts sur coûts préétablis - ترحيل الفروق في التكاليف المحددة مسبقًا",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-987,"Report des différences d'incorporation - الإبلاغ عن فروق التأسيس",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-988,"Report des résultats - الإبلاغ عن النتائج",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-991,"Liaisons internes - اتصالات داخلية",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
-996,"Cessions fournies - المهام المقدمة",Off-Balance Sheet,False,DELTA TES,ANALYTIQUE,,,faible,
+Code,Nom du compte,Type,Lettrage des paiements,Sociétés,État,Nature,Impôts applicables,Risque CGI,Compte parent
+33020000,"Produit en cours P 2 - المنتج قيد التنفيذ P2",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33210000,"Travaux en cours T 1 - الأعمال قيد التنفيذ T1",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33220000,"Travaux en cours T 2 - الأعمال قيد التنفيذ T2",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33510000,"Études en cours E 1 - الدراسات الجارية E1",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33520000,"Études en cours E 2 - الدراسات الجارية E2",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33710000,"Prestations de services en cours S 1 - الخدمات الجارية S1",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+33720000,"Prestations de services en cours S 2 - الخدمات الجارية S2",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+40500000,"Fournisseurs - Effets à payer - الموردين - الأوراق التجارية المستحقة الدفع",Payable,TRUE,DELTA TES,BILAN,,,faible,
+41030000,"Clients, Etat & collectivités publiques - العملاء، الدولة والجماعات المحلية",Receivable,TRUE,DELTA TES,BILAN,,,faible,
+41050000,"Clients, sociétés apparentées - العملاء، الشركات المرتبطة",Receivable,TRUE,DELTA TES,BILAN,,,faible,
+41080000,"Clients - Retenues de garantie - العملاء - استقطاعات الضمان",Receivable,TRUE,DELTA TES,BILAN,,,faible,
+41200000,"Clients douteux ou litigieux - عملاء مشكوك فيهم أو متنازع عليهم",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+41500000,"Clients - Effets à recevoir - العملاء - الأوراق التجارية المستحقة القبض",Receivable,TRUE,DELTA TES,BILAN,,,faible,
+41700000,"Créances sur travaux non encore facturés - مستحقات عن أعمال لم يتم إصدار فاتورة بها بعد",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+41800000,"Clients - Factures à établir - العملاء - فواتير سيتم إصدارها",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+41900000,"Clients créditeurs - Avances et acomptes reçus sur commandes - عملاء دائنون - سلف ودفعات مقدمة مستلمة على الطلبيات",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+41960000,"Clients créditeurs - Dettes pour emballages et matériels consignés - عملاء دائنون - ديون على التعبئة والتغليف والمعدات المودعة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+41970000,"Clients créditeurs - Rabais, remises, ristournes à accorder et autres avoirs à établir - عملاء دائنون - تخفيضات وخصومات واستردادات",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+42000000,"Personnel - Rémunérations dues - الموظفون - المكافآت المستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42200000,"Organisation sociale rattachée à l'entreprise - المنظمات الاجتماعية المرتبطة بالمؤسسة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42500000,"Personnel - Avances et acomptes - الموظفون - السلف والدفعات المقدمة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+42600000,"Personnel - Dépôts - الموظفون - الودائع",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42700000,"Personnel - Oppositions - الموظفون - الحجوزات",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42800000,"Personnel - Dettes provisionnées pour congés à payer - الموظفون - مخصص ديون الإجازات المستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42860000,"Personnel - Autres charges à payer - الموظفون - مصاريف أخرى مستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+42870000,"Personnel - Produits à recevoir - الموظفون - إيرادات مستحقة القبض",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43000000,"État et autres collectivités publiques - الدولة والجماعات المحلية الأخرى",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43100000,"Opérations de participation avec l'État et les collectivités - عمليات المشاركة مع الدولة والجماعات المحلية",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43110000,"État - Subventions à recevoir - Subventions d'investissement - الدولة - إعانات مستحقة القبض - إعانات الاستثمار",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43200000,"État - Impôts sur les bénéfices - الدولة - ضرائب على الأرباح",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43300000,"Impôts recouvrables sur les tiers - ضرائب قابلة للتحصيل من الأطراف الثالثة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43400000,"Impôts sur traitements et salaires - ضرائب على الرواتب والأجور",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43500000,"État - TVA déductible sur autres biens et services - الدولة - ضريبة القيمة المضافة القابلة للخصم على السلع والخدمات الأخرى",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43550000,"État - TVA à décaisser - الدولة - ضريبة القيمة المضافة الواجب دفعها",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43551000,"Compte courant TVA à décaisser - الحساب الجاري لضريبة القيمة المضافة الواجب دفعها",Payable,TRUE,DELTA TES,BILAN,,,faible,
+43567000,"Crédit d'État - TVA à reporter - ائتمان الدولة - ضريبة القيمة المضافة المرحلة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43567100,"Compte courant TVA à recevoir - الحساب الجاري لضريبة القيمة المضافة المستحقة القبض",Receivable,TRUE,DELTA TES,BILAN,,,faible,
+43570000,"État - TVA collectée - الدولة - ضريبة القيمة المضافة المحصلة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43581000,"Acomptes - Régime simplifié d'imposition - دفعات مقدمة - نظام الضرائب المبسط",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43582000,"Acomptes - Régime du forfait - دفعات مقدمة - نظام المقطوع",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43586000,"Taxes sur le chiffre d'affaires sur factures non parvenues - ضرائب على رقم الأعمال على فواتير لم تصل",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+43587000,"Taxes sur le chiffre d'affaires sur factures à établir - ضرائب على رقم الأعمال على فواتير سيتم إصدارها",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43600000,"Douanes et autres impôts et taxes - الجمارك والضرائب والرسوم الأخرى",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43700000,"Obligations cautionnées - السندات المضمونة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43780000,"Autres impôts, taxes et versements assimilés - ضرائب ورسوم ومدفوعات مماثلة أخرى",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+43800000,"État - Charges à payer - الدولة - مصاريف مستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+44000000,"Sécurité Sociale - الضمان الاجتماعي",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+44200000,"Autres organismes sociaux - مؤسسات اجتماعية أخرى",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+44800000,"Organismes sociaux - Autres charges à payer - المؤسسات الاجتماعية - مصاريف أخرى مستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+45000000,"Associés comptes d'apport en société - الشركاء - حسابات المساهمة في الشركة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+45100000,"Actionnaires - Capital souscrit et appelé, non versé - المساهمين - رأس المال المكتتب به والمطلوب غير المدفوع",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+45200000,"Associés - Versements anticipés & reçus sur augmentation de capital - الشركاء - دفعات مقدمة ومستلمة على زيادة رأس المال",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+45300000,"Actionnaires défaillants - مساهمين متخلفين",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+45400000,"Associés - Capital à rembourser - الشركاء - رأس المال الواجب سداده",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+45500000,"Associés - Dividendes à payer - الشركاء - أرباح مستحقة الدفع",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+45600000,"Comptes courants des associés et administrateurs - الحسابات الجارية للشركاء والإداريين",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+45700000,"Comptes des Sociétés - حسابات الشركات",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+45800000,"Associés - Opérations faites en commun et en GIE - Opérations courantes - الشركاء - العمليات المشتركة - العمليات الجارية",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+46000000,"Débiteurs et créditeurs divers - مدينون ودائنون متنوعون",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+46200000,"Créances sur cessions d'immobilisations - مستحقات عن بيع الأصول الثابتة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+46400000,"Autres comptes débiteurs ou créditeurs - حسابات مدينة أو دائنة أخرى",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+46800000,"Charges à payer & produits à recevoir - مصاريف مستحقة وإيرادات مستحقة القبض",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+46860000,"Charges à payer - مصاريف مستحقة",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+46865000,"Intérêts courus et non échus sur emprunts et créances - فوائد مستحقة وغير مستحقة بعد على القروض والمستحقات",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+46870000,"Produits à recevoir - إيرادات مستحقة القبض",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+46875000,"Produits d'intérêts courus et non échus sur prêts et débiteurs - إيرادات فوائد مستحقة وغير مستحقة بعد على القروض والمدينين",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+46880000,"Indemnités à recevoir pour sinistres - تعويضات مستحقة القبض عن الأضرار",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+48000000,"Charges constatées d'avance - مصاريف مسجلة مقدماً",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+48100000,"Produits constatés d'avance - إيرادات مسجلة مقدماً",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+48400000,"Différences de conversion sur opérations en devise (actif) - فروق التحويل على العمليات بالعملات الأجنبية (أصول)",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+48500000,"Différences de conversion sur opérations en devise (passif) - فروق التحويل على العمليات بالعملات الأجنبية (خصوم)",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+48600000,"Comptes d'abonnement des charges et produits - حسابات الاشتراك في المصاريف والإيرادات",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+48660000,"Comptes de répartition périodique des charges - حسابات التوزيع الدوري للمصاريف",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+48670000,"Comptes de répartition périodique des produits - حسابات التوزيع الدوري للإيرادات",Current Liabilities,FALSE,DELTA TES,BILAN,,,faible,
+48800000,"Comptes d'attente et à régulariser - حسابات الانتظار والتسوية",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49000000,"Provisions pour dépréciation des comptes tiers - مخصصات انخفاض قيمة حسابات الأطراف الثالثة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49100000,"Provisions pour dépréciation des comptes de clients - مخصصات انخفاض قيمة حسابات العملاء",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49500000,"Provisions pour dépréciation des comptes associés et groupements - مخصصات انخفاض قيمة حسابات الشركاء والمجموعات",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49510000,"Provisions pour dépréciation des comptes du groupe - مخصصات انخفاض قيمة حسابات المجموعة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49550000,"Provisions pour dépréciation des comptes courants des associés - مخصصات انخفاض قيمة الحسابات الجارية للشركاء",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+49600000,"Provisions pour dépréciation - Autres comptes débiteurs - مخصصات انخفاض القيمة - حسابات مدينة أخرى",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+50000000,"Emprunts à court terme - قروض قصيرة الأجل",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+51000000,"Prêts à court terme - قروض قصيرة الأجل (ممنوحة)",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52000000,"Valeurs mobilières de placement - Actions propres - الأوراق المالية للاستثمار - أسهم الخزينة",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52500000,"Valeurs mobilières de placement - Autres titres conférant un droit de propriété - الأوراق المالية للاستثمار - أوراق مالية أخرى تمنح حق الملكية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52600000,"Obligations - السندات",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52610000,"Obligations cotées - سندات مقيدة",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52650000,"Obligations non cotées - سندات غير مقيدة",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52700000,"Bons du Trésor et bons de caisse à court terme - أذونات الخزينة والصناديق قصيرة الأجل",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52800000,"Autres valeurs mobilières de placement - أوراق مالية للاستثمار أخرى",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+52900000,"Versements restant à effectuer sur valeurs mobilières de placement non libérées - دفعات متبقية على أوراق مالية للاستثمار غير مكتتب بها بالكامل",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+54000000,"Chèques à encaisser - شيكات للتحصيل",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+54100000,"Effets à l'encaissement - أوراق تجارية للتحصيل",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+54200000,"Effets à l'escompte - أوراق تجارية للخصم",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+54700000,"Coupons échus à l'encaissement - كوبونات مستحقة للتحصيل",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55000000,"Banques, instituts financiers et assimilés - البنوك والمؤسسات المالية والمماثلة",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55000001,"Banque - البنك",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55000002,"Compte d'attente de la banque - حساب انتظار البنك",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+55000003,"Paiements entrants en suspens - مدفوعات واردة معلقة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+55000004,"Paiements sortants en suspens - مدفوعات صادرة معلقة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+55010000,"Comptes en monnaie nationale - حسابات بالعملة الوطنية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55040000,"Banques - Comptes en devises - البنوك - حسابات بالعملات الأجنبية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55400000,"Chèques postaux - شيكات بريدية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55500000,"Caisses du Trésor et des établissements publics - صناديق الخزينة والمؤسسات العامة",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55600000,"Agents de change - وسطاء الأوراق المالية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55800000,"Autres organismes financiers - مؤسسات مالية أخرى",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55900000,"Concours bancaires courants - تسهيلات مصرفية جارية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55910000,"Concours bancaires courants - Crédit de mobilisation de créances commerciales (CMCC) - تسهيلات مصرفية جارية - ائتمان تعبئة المستحقات التجارية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55930000,"Concours bancaires courants - Mobilisation de créances nées à l'étranger - تسهيلات مصرفية جارية - تعبئة مستحقات متكونة في الخارج",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+55980000,"Concours bancaires courants - Intérêts courus sur concours bancaires courants - تسهيلات مصرفية جارية - فوائد مستحقة على التسهيلات المصرفية الجارية",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+56000000,"Caisse - الصندوق",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+56010000,"Caisse Principale - الصندوق الرئيسي",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+56200000,"Caisses succursales - صناديق الفروع",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+57000000,"Régies d'avances et accréditifs - مصالح السلف والاعتمادات",Bank and Cash,FALSE,DELTA TES,BILAN,,,faible,
+58000000,"Virement de fonds - تحويلات الأموال",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+58000001,"Transfert de liquidités - تحويل السيولة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+58000002,"Fonds en transit - أموال في الطريق",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+58600000,"Achats comptant - مشتريات نقدية",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+58700000,"Ventes comptant - مبيعات نقدية",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+59000000,"Provisions pour dépréciation des comptes financiers - مخصصات انخفاض قيمة الحسابات المالية",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+59100000,"Provisions pour dépréciation des prêts à court terme - مخصصات انخفاض قيمة القروض قصيرة الأجل",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+59200000,"Provisions pour dépréciation des autres valeurs mobilières de placement et créances assimilées - مخصصات انخفاض قيمة الأوراق المالية للاستثمار الأخرى والمستحقات المماثلة",Current Assets,FALSE,DELTA TES,BILAN,,,faible,
+60000000,"Marchandises - البضائع",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60010000,"Achats de marchandises (ou groupe) A - مشتريات البضائع (المجموعة أ)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60020000,"Achats de marchandises (ou groupe) B - مشتريات البضائع (المجموعة ب)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60100000,"Matières premières - المواد الخام",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60110000,"Achats stockés - Matières premières (ou groupe) A - مشتريات مخزنة - مواد خام (المجموعة أ)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60111000,"Achats stockés - Matières consommables (ou groupe) C - مشتريات مخزنة - مواد استهلاكية (المجموعة ج)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60112000,"Achats stockés - Matières consommables (ou groupe) D - مشتريات مخزنة - مواد استهلاكية (المجموعة د)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60120000,"Achats stockés - matières premières (ou groupe) B - مشتريات مخزنة - مواد خام (المجموعة ب)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60121000,"Achats stockés - Combustibles - مشتريات مخزنة - وقود",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60122000,"Fournitures et matériels d'entretien - اللوازم ومواد الصيانة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60123000,"Achats stockés - Fournitures d'atelier et d'usine - مشتريات مخزنة - لوازم الورش والمصنع",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60124000,"Achats Petit outillage - مشتريات - أدوات صغيرة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60125000,"Achats stockés - Produits d'entretien - مشتريات مخزنة - منتجات الصيانة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60126000,"Achats stockés - Fournitures de bureau - مشتريات مخزنة - لوازم مكتبية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60128000,"Autres matières et fournitures - مواد ولوازم أخرى",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60200000,"Achats stockés - Emballages perdus - مشتريات مخزنة - تغليف مستهلك",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60250000,"Achats stockés - Emballages récupérables non identifiables - مشتريات مخزنة - تغليف قابل للاسترداد غير قابل للتعريف",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60270000,"Achats stockés - Emballages à usage mixte - مشتريات مخزنة - تغليف متعدد الاستخدامات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60300000,"Variation des stocks de marchandises - تغير مخزون البضائع",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+60310000,"Variation des stocks de matières premières et autres approvisionnements - تغير مخزون المواد الخام والتوريدات الأخرى",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+60320000,"Variation des stocks d'emballages - تغير مخزون التغليف",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+60600000,"Fournitures non stockables - توريدات غير قابلة للتخزين",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60610000,"Fournitures non stockables (eau, énergie...) - توريدات غير قابلة للتخزين (ماء، طاقة...)",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60610100,"Combustibles, carburants, lubrifiants - وقود، محروقات، مواد تشحيم",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60610200,"Eau et électricité - ماء وكهرباء",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60620000,"Fournitures d'entretien et de petit équipement - لوازم الصيانة والمعدات الصغيرة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60630000,"Fourn. d'atelier, d'usine et magas. - لوازم الورش والمصنع والمخزن",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60640000,"Petit outillage non stockable - أدوات صغيرة غير قابلة للتخزين",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60650000,"Produits d'entretien - منتجات الصيانة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60660000,"Fournitures administratives - لوازم إدارية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60670000,"Vêtements de travail - ملابس العمل",Expenses,FALSE,DELTA TES,CPC,,,faible,
+60680000,"Achats autres matières et fournitures - مشتريات مواد ولوازم أخرى",Expenses,FALSE,DELTA TES,CPC,,,faible,
+61000000,"Sous-traitance générale - المقاولة من الباطن العامة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62000000,"Locations immobilières - إيجارات عقارية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62000500,"Charges locatives et de copropriété - رسوم الإيجار والملكية المشتركة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62010000,"Locations mobilières - إيجارات منقولة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62020000,"Redevance de crédit-bail - رسوم الإيجار التمويلي",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62030000,"Locations malis sur emballages - خسائر على التغليف",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62100000,"Travaux d'entretien et de réparation - أعمال الصيانة والإصلاح",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62110000,"Entretien et réparations sur biens immobiliers - صيانة وإصلاح الممتلكات العقارية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62130000,"Entretien et réparations sur biens mobiliers - صيانة وإصلاح الممتلكات المنقولة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62160000,"Maintenance - الصيانة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+62300000,"Assurance multirisques - تأمين متعدد المخاطر",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62310000,"Assurance risques d'exploitation - تأمين مخاطر التشغيل",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62340000,"Assurance Transport - تأمين النقل",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62346000,"Assurance transport sur achats - تأمين النقل على المشتريات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62347000,"Assurance transport sur ventes - تأمين النقل على المبيعات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62348000,"Assurance transport sur autres biens - تأمين النقل على سلع أخرى",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62400000,"Études et recherches - دراسات وأبحاث",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62500000,"Documentation générale et technique - وثائق عامة وتقنية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+62600000,"Frais de colloques, séminaires, conférences - رسوم الندوات والحلقات الدراسية والمؤتمرات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63000000,"Transports sur achats - النقل على المشتريات",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63010000,"Transports sur ventes - النقل على المبيعات",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63020000,"Transports entre établissements ou chantiers - النقل بين المؤسسات أو مواقع العمل",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63050000,"Transports collectifs du personnel - النقل الجماعي للموظفين",Expenses,TRUE,DELTA TES,CPC,,,moyen,
+63080000,"Transports divers - نقل متنوع",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63100000,"Voyages et déplacements - السفر والتنقلات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63150000,"Missions - المهمات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63170000,"Réceptions - حفلات الاستقبال",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63200000,"Frais postaux et frais de télécommunications - رسوم البريد والاتصالات",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63201000,"Frais postaux - رسوم بريدية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63202000,"Frais Téléphone Fixe - رسوم الهاتف الثابت",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63203000,"Frais Téléphones Mobiles - رسوم الهواتف المحمولة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63204000,"Frais internet / E-mail - رسوم الإنترنت/البريد الإلكتروني",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63205000,"Courriers express (DHL-UPS-...) - رسائل سريعة (دي إتش إل - يو بي إس - ...)",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63300000,"Personnel intérimaire - موظفون مؤقتون",Expenses,TRUE,DELTA TES,CPC,,,élevé,
+63310000,"Honoraires - أتعاب",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63320000,"Frais d'actes et de contentieux - رسوم العقود والمنازعات",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63330000,"Traitement automatique des informations - معالجة المعلومات الآلية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63340000,"Commissions et courtages - عمولات ووساطة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63341000,"Commissions et courtages sur achats - عمولات ووساطة على المشتريات",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63342000,"Commissions et courtages sur ventes - عمولات ووساطة على المبيعات",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63380000,"Divers - متنوع",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63400000,"Publicité et propagande - إعلان ودعاية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63410000,"Publicité en ligne - إعلان عبر الإنترنت",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63420000,"Services cloud computing (SaaS, hébergement, stockage) - خدمات الحوسبة السحابية (SaaS، الاستضافة، التخزين)",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63430000,"Services d'intermédiation par plateformes numériques - خدمات الوساطة عبر المنصات الرقمية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63440000,"Services d'intelligence artificielle et d'assistance automatisée - خدمات الذكاء الاصطناعي والمساعدة الآلية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63500000,"Commissions et frais sur émission d'emprunts - عمولات ورسوم على إصدار القروض",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63510000,"Autres frais et commissions sur prestations de services - رسوم وعمولات أخرى على تقديم الخدمات",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63540000,"Frais sur effets - رسوم على الأوراق التجارية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63550000,"Frais sur titres (achat, vente, garde) - رسوم على الأوراق المالية (شراء، بيع، حفظ)",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63560000,"Location de coffres - إيجار الخزائن",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+63700000,"Quote-part frais du siège à l'étranger - حصة من مصاريف المقر الرئيسي في الخارج",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+63800000,"Charges diverses - مصاريف متنوعة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+63810000,"Frais de vérification NIF fournisseurs - رسوم التحقق من المعرف الضريبي للموردين",Expenses,FALSE,DELTA TES,CPC,,,faible,
+64000000,"Charges et pertes diverses - مصاريف وخسائر متنوعة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+64100000,"Redevances pour concessions brevets, licences, marques, procédés, logiciels - إتاوات عن الامتيازات وبراءات الاختراع والتراخيص والعلامات والعمليات والبرمجيات",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64200000,"Rabais, remises et ristournes accordés - تخفيضات وخصومات واستردادات ممنوحة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+64300000,"Jetons de présence - مكافآت الحضور",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64500000,"Charges exceptionnelles - Dons, libéralités - مصاريف استثنائية - تبرعات وهبات",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64600000,"Créances irrécouvrables - ديون معدومة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64610000,"Créances de l'exercice - مستحقات السنة المالية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64640000,"Créances des exercices antérieurs - مستحقات سنوات مالية سابقة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64700000,"Amendes pénales - غرامات جزائية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+64800000,"Pertes d'actif non immobilisé - خسائر أصول غير مرسملة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64804000,"Charges exceptionnelles - Créances devenues irrécouvrables dans l'exercice - مصاريف استثنائية - ديون أصبحت معدومة خلال السنة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64807000,"Charges exceptionnelles - Rappels d'impôts (autres qu'impôts sur les bénéfices) - مصاريف استثنائية - تذكيرات ضريبية (غير ضرائب الأرباح)",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64808000,"Autres charges exceptionnelles sur opération de gestion - مصاريف استثنائية أخرى على عمليات التسيير",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64810000,"Pertes sur actifs immobilisés - خسائر على الأصول المرسملة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64811000,"Valeurs comptables des éléments d'actif cédés - Immobilisations incorporelles - قيم دفترية لعناصر الأصول المباعة - أصول غير ملموسة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64812000,"Valeurs comptables des éléments d'actif cédés - Immobilisations corporelles - قيم دفترية لعناصر الأصول المباعة - أصول ملموسة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64816000,"Valeurs comptables des éléments d'actif cédés - Immobilisations financières - قيم دفترية لعناصر الأصول المباعة - أصول مالية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64820000,"Charges exceptionnelles - Lots - مصاريف استثنائية - جوائز",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64830000,"Charges exceptionnelles - Malis provenant de clauses d'indexation - مصاريف استثنائية - خسائر ناتجة عن بنود المقارنة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64840000,"Charges exceptionnelles - Malis provenant du rachat par l'entreprise d'actions et obligations émises par elle-même - مصاريف استثنائية - خسائر ناتجة عن إعادة شراء المؤسسة لأسهم وسندات أصدرتها بنفسها",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+64880000,"Charges exceptionnelles diverses - مصاريف استثنائية متنوعة",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+65000000,"Salaires et appointements - رواتب وأجور",Expenses,TRUE,DELTA TES,CPC,,,élevé,
+65010000,"Main d'oeuvre occasionnelle - عمالة مؤقتة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65030000,"Heures supplémentaires - ساعات إضافية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65050000,"Congés payés - إجازات مدفوعة الأجر",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65060000,"Primes et gratifications - مكافآت ومنح",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65070000,"Indemnités de préavis & licenciement - تعويضات الإشعار والفصل",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65080000,"Indemnités et avantages divers en espèces - تعويضات ومزايا نقدية متنوعة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65100000,"Rémunération du travail de l'exploitant - مكافأة عمل المشغل",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65200000,"Cotisations de sécurité sociale - اشتراكات الضمان الاجتماعي",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65250000,"Cotisations aux mutuelles - اشتراكات الصناديق التعاضدية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65260000,"Cotisations aux caisses de retraites - اشتراكات صناديق التقاعد",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65270000,"Prestations directes, familiales et de retraite - منح مباشرة، عائلية وتقاعدية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65400000,"Cotisations sociales personnelles de l'exploitant - اشتراكات اجتماعية شخصية للمشغل",Expenses,TRUE,DELTA TES,CPC,,,faible,
+65500000,"Versements aux autres oeuvres sociales - مدفوعات للأعمال الاجتماعية الأخرى",Expenses,FALSE,DELTA TES,CPC,,,faible,
+65510000,"Médecine du travail, pharmacie - طب العمل، صيدلية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+65520000,"Soins médicaux et pharmacie - رعاية طبية وصيدلية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+65580000,"Prestations diverses fournies au personnel - منح متنوعة مقدمة للموظفين",Expenses,FALSE,DELTA TES,CPC,,,faible,
+65600000,"Frais de recyclage et de formation professionnelle - رسوم إعادة التأهيل والتكوين المهني",Expenses,FALSE,DELTA TES,CPC,,,faible,
+65700000,"Avantages en nature - مزايا عينية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+65800000,"Autres charges de personnel - مصاريف أخرى للموظفين",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66000000,"Impôts fonciers et taxes annexes - ضرائب عقارية ورسوم ملحقة",Expenses,TRUE,DELTA TES,CPC,,,moyen,
+66010000,"Patente et droit de licence - رسوم براءة الاختراع والترخيص",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66020000,"Taxe sur les véhicules à moteur - ضريبة المركبات الآلية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66050000,"Taxe d'apprentissage - ضريبة التكوين المهني",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66060000,"Impôts régionaux - ضرائب جهوية",Expenses,TRUE,DELTA TES,CPC,,,moyen,
+66070000,"Taxes sur le bétail - ضريبة الثروة الحيوانية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66100000,"Taxes sur le chiffre d'affaires - ضرائب على رقم الأعمال",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66110000,"Taxes de consommation - ضرائب استهلاكية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+66180000,"Autres impôts indirects et taxes spéciales - ضرائب غير مباشرة ورسوم خاصة أخرى",Expenses,TRUE,DELTA TES,CPC,,,moyen,
+66200000,"Droits d'enregistrement des actes et marchés - رسوم تسجيل العقود والصفقات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66210000,"Droits de timbre - رسوم الطوابع",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66280000,"Autres droits - رسوم أخرى",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66300000,"Droits de douane à l'importation - رسوم جمركية على الواردات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66310000,"Droits de douane à l'exportation - رسوم جمركية على الصادرات",Expenses,FALSE,DELTA TES,CPC,,,faible,
+66400000,"Impôts et taxes dans le cadre d'organismes affiliés - ضرائب ورسوم في إطار مؤسسات تابعة",Expenses,TRUE,DELTA TES,CPC,,,faible,
+66500000,"Taxes perçues par les organismes publics internationaux - رسوم تحصيلها المنظمات العامة الدولية",Expenses,TRUE,DELTA TES,CPC,,,faible,
+66600000,"Impôts et taxes exigibles à l'étranger - ضرائب ورسوم مستحقة في الخارج",Expenses,TRUE,DELTA TES,CPC,,,faible,
+66700000,"Pénalités et amendes fiscales - عقوبات وغرامات ضريبية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+67000000,"Charges financières - مصاريف مالية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+67200000,"Intérêts des comptes courants - الفوائد على الحسابات الجارية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+67300000,"Intérêts bancaires - الفائدة البنكية",Expenses,FALSE,DELTA TES,CPC,,,faible,
+67400000,"Intérêts des obligations cautionnées - الفوائد على السندات المضمونة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+67600000,"Escomptes accordés - الخصومات الممنوحة",Expenses,FALSE,DELTA TES,CPC,,,faible,
+67800000,"Pertes de change - خسائر الصرف",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+68000000,"Dotations aux amortissements - مخصصات الإهتلاك",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68010000,"Dotations aux amortissements sur immobilisations incorporelles et corporelles - مخصصات إهتلاك الأصول غير الملموسة والملموسة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68011000,"Dotations aux amortissements sur immobilisations incorporelles - مخصصات إهتلاك الأصول غير الملموسة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68012000,"Dotations aux amortissements sur immobilisations corporelles - مخصصات إهتلاك الأصول الملموسة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68020000,"Dotations aux amortissements des charges d'exploitation à répartir - مخصصات إهتلاك مصاريف التشغيل الواجب توزيعها",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68500000,"Dotations aux provisions pour dépréciation des éléments d'actif - مخصصات انخفاض قيمة عناصر الأصول",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68600000,"Dotations aux dispositions réglementées - مخصصات الأحكام التنظيمية",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+68650000,"Dotations aux provisions pour risques et charges financiers - مخصصات المخاطر والأعباء المالية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68662000,"Dotations aux dépréciations des immobilisations financières - مخصصات انخفاض قيمة الأصول المالية الثابتة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68700000,"Dotations aux provisions pour risques et charges d'exploitation - مخصصات المخاطر والأعباء التشغيلية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68750000,"Dotations aux provisions exceptionnelles - مخصصات استثنائية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+68760000,"Dotations aux dépréciations exceptionnelles - مخصصات انخفاض قيمة استثنائية",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+70000000,"Ventes de marchandises - مبيعات البضائع",Income,FALSE,DELTA TES,CPC,,,faible,
+70010000,"Ventes de marchandises exonérées - مبيعات البضائع المعفاة",Income,FALSE,DELTA TES,CPC,,,faible,
+70020000,"Ventes de marchandises soumises à TVA - مبيعات البضائع الخاضعة لضريبة القيمة المضافة",Income,FALSE,DELTA TES,CPC,,,faible,
+70021000,"Ventes à taux réduit - مبيعات بالمعدل المخفض",Income,FALSE,DELTA TES,CPC,,,faible,
+70022000,"Ventes à taux normal - مبيعات بالمعدل العادي",Income,FALSE,DELTA TES,CPC,,,faible,
+70100000,"Production de biens - إنتاج السلع",Income,FALSE,DELTA TES,CPC,,,faible,
+70101000,"Production de biens exonérés - إنتاج السلع المعفاة",Income,FALSE,DELTA TES,CPC,,,faible,
+70102000,"Production de biens soumis à TVA - إنتاج السلع الخاضعة لضريبة القيمة المضافة",Income,FALSE,DELTA TES,CPC,,,faible,
+70102100,"Production de biens à taux réduit - إنتاج السلع بالمعدل المخفض",Income,FALSE,DELTA TES,CPC,,,faible,
+70102200,"Production de biens à taux normal - إنتاج السلع بالمعدل العادي",Income,FALSE,DELTA TES,CPC,,,faible,
+70120000,"Travaux - أشغال",Income,FALSE,DELTA TES,CPC,,,faible,
+70121000,"Travaux exonérés - أشغال معفاة",Income,FALSE,DELTA TES,CPC,,,faible,
+70122000,"Travaux soumis à TVA - أشغال خاضعة لضريبة القيمة المضافة",Income,FALSE,DELTA TES,CPC,,,faible,
+70122100,"Travaux à taux réduit - أشغال بالمعدل المخفض",Income,FALSE,DELTA TES,CPC,,,faible,
+70122200,"Travaux à taux normal - أشغال بالمعدل العادي",Income,FALSE,DELTA TES,CPC,,,faible,
+70150000,"Études - دراسات",Income,FALSE,DELTA TES,CPC,,,faible,
+70151000,"Études exonérées - دراسات معفاة",Income,FALSE,DELTA TES,CPC,,,faible,
+70152000,"Études soumises à TVA - دراسات خاضعة لضريبة القيمة المضافة",Income,FALSE,DELTA TES,CPC,,,faible,
+70152100,"Études à taux réduit - دراسات بالمعدل المخفض",Income,FALSE,DELTA TES,CPC,,,faible,
+70152200,"Études à taux normal - دراسات بالمعدل العادي",Income,FALSE,DELTA TES,CPC,,,faible,
+70170000,"Ventes de prestations de services - مبيعات الخدمات",Income,FALSE,DELTA TES,CPC,,,faible,
+70171000,"Prestations exonérées - خدمات معفاة",Income,FALSE,DELTA TES,CPC,,,faible,
+70172000,"Prestations soumises à TVA - خدمات خاضعة لضريبة القيمة المضافة",Income,FALSE,DELTA TES,CPC,,,faible,
+70172100,"Prestations à taux réduit - خدمات بالمعدل المخفض",Income,FALSE,DELTA TES,CPC,,,faible,
+70172200,"Prestations à taux normal - خدمات بالمعدل العادي",Income,FALSE,DELTA TES,CPC,,,faible,
+70600000,"Produits des services exploités dans l'intérêt du personnel - إيرادات الخدمات المشغلة لصالح الموظفين",Income,TRUE,DELTA TES,CPC,,,faible,
+70610000,"Commissions et courtages - عمولات ووساطة",Income,FALSE,DELTA TES,CPC,,,faible,
+70620000,"Locations diverses - إيجارات متنوعة",Income,FALSE,DELTA TES,CPC,,,faible,
+70630000,"Bonis sur reprises d'emballages consignés - مكافآت على استرداد التغليف المودع",Income,FALSE,DELTA TES,CPC,,,faible,
+70640000,"Ports et frais accessoires facturés - رسوم الشحن والمصاريف الإضافية المحصلة",Income,TRUE,DELTA TES,CPC,,,faible,
+70650000,"Ventes d'emballages achetés - مبيعات التغليف المشترى",Income,FALSE,DELTA TES,CPC,,,faible,
+70651000,"Ventes d'emballages produits - مبيعات التغليف المنتج",Income,FALSE,DELTA TES,CPC,,,faible,
+70680000,"Autres produits d'activités annexes (cessions d'approvisionnements...) - إيرادات أخرى من الأنشطة الملحقة (التخلي عن التوريدات...)",Income,FALSE,DELTA TES,CPC,,,faible,
+70720000,"Ventes de marchandises (ou groupe) B - مبيعات البضائع (المجموعة ب)",Income,FALSE,DELTA TES,CPC,,,faible,
+70840000,"Mise à disposition de personnel facturée - توفير الموظفين مفوتر",Income,FALSE,DELTA TES,CPC,,,faible,
+70870000,"Bonifications obtenues des clients et primes sur ventes - مكافآت محصل عليها من العملاء وعلاوات على المبيعات",Income,FALSE,DELTA TES,CPC,,,faible,
+70920000,"Rabais, remises et ristournes sur ventes de produits intermédiaires - تخفيضات وخصومات واستردادات على مبيعات المنتجات الوسيطة",Income,FALSE,DELTA TES,CPC,,,faible,
+70940000,"Rabais, remises et ristournes sur travaux - تخفيضات وخصومات واستردادات على الأشغال",Income,FALSE,DELTA TES,CPC,,,faible,
+70950000,"Rabais, remises et ristournes sur études - تخفيضات وخصومات واستردادات على الدراسات",Income,FALSE,DELTA TES,CPC,,,faible,
+70960000,"Rabais, remises et ristournes sur prestations de services - تخفيضات وخصومات واستردادات على الخدمات",Income,FALSE,DELTA TES,CPC,,,faible,
+70970000,"Rabais, remises et ristournes sur ventes de marchandises - تخفيضات وخصومات واستردادات على مبيعات البضائع",Income,FALSE,DELTA TES,CPC,,,faible,
+70980000,"Rabais, remises et ristournes sur produits des activités annexes - تخفيضات وخصومات واستردادات على إيرادات الأنشطة الملحقة",Income,FALSE,DELTA TES,CPC,,,faible,
+71000000,"Production stockée ou déstockée - إنتاج مخزن أو مسحوب من المخزون",Income,FALSE,DELTA TES,CPC,,,moyen,
+71100000,"Variation des en-cours de production - تغير الأعمال قيد الإنتاج",Income,FALSE,DELTA TES,CPC,,,moyen,
+71300000,"Variation des en-cours de production de biens - Produits en cours - تغير الأعمال قيد الإنتاج للسلع - منتجات قيد التنفيذ",Income,FALSE,DELTA TES,CPC,,,moyen,
+71320000,"Variation des en-cours de production de biens - Travaux en cours - تغير الأعمال قيد الإنتاج للسلع - أشغال قيد التنفيذ",Income,FALSE,DELTA TES,CPC,,,moyen,
+71350000,"Variation des en-cours de production de services - Études en cours - تغير الأعمال قيد الإنتاج للخدمات - دراسات جارية",Income,FALSE,DELTA TES,CPC,,,moyen,
+71370000,"Variation des en-cours de production de services - Prestations de services en cours - تغير الأعمال قيد الإنتاج للخدمات - خدمات جارية",Income,FALSE,DELTA TES,CPC,,,moyen,
+71400000,"Variation des stocks de produits intermédiaires - تغير مخزون المنتجات الوسيطة",Income,FALSE,DELTA TES,CPC,,,faible,
+71500000,"Variation des stocks de produits finis - تغير مخزون المنتجات النهائية",Income,FALSE,DELTA TES,CPC,,,faible,
+71600000,"Variation des stocks de produits résiduels - تغير مخزون المنتجات المتبقية",Income,FALSE,DELTA TES,CPC,,,faible,
+72000000,"Production de l'entreprise pour elle-même - إنتاج المؤسسة لذاتها",Income,FALSE,DELTA TES,CPC,,,faible,
+72200000,"Production immobilisée - إنتاج مرسمل",Income,FALSE,DELTA TES,CPC,,,élevé,
+72210000,"Production immobilisée - Immobilisations incorporelles - إنتاج مرسمل - أصول غير ملموسة",Income,FALSE,DELTA TES,CPC,,,élevé,
+72220000,"Production immobilisée - Immobilisations corporelles - إنتاج مرسمل - أصول ملموسة",Income,FALSE,DELTA TES,CPC,,,élevé,
+72300000,"Production auto-consommée - إنتاج استهلاكي ذاتي",Income,FALSE,DELTA TES,CPC,,,faible,
+72600000,"Services rendus par l'entreprise pour elle-même - خدمات تؤديها المؤسسة لذاتها",Income,FALSE,DELTA TES,CPC,,,faible,
+74000000,"Fermages et métayage - إيجارات الأراضي والزراعة",Income,FALSE,DELTA TES,CPC,,,moyen,
+74100000,"Redevances pour concessions, brevets, licences, marques, procédés, logiciels - إتاوات عن الامتيازات وبراءات الاختراع والتراخيص والعلامات والعمليات والبرمجيات",Income,FALSE,DELTA TES,CPC,,,faible,
+74200000,"Rabais, remises et ristournes obtenues sur Achats - تخفيضات وخصومات واستردادات محصل عليها على المشتريات",Income,FALSE,DELTA TES,CPC,,,faible,
+74300000,"Jetons de présence et rémunérations d'administrateurs, gérants... - مكافآت الحضور وأتعاب الإداريين والمديرين...",Income,FALSE,DELTA TES,CPC,,,faible,
+74400000,"Produits exceptionnels - Quote-part des subventions d'investissement virée au résultat de l'exercice - إيرادات استثنائية - حصة إعانات الاستثمار المحولة إلى نتيجة السنة المالية",Income,FALSE,DELTA TES,CPC,,,moyen,
+74500000,"Cotisations et dons reçus - اشتراكات وتبرعات مستلمة",Income,FALSE,DELTA TES,CPC,,,faible,
+74600000,"Produits exceptionnels - Rentrées sur créances amorties - إيرادات استثنائية - تحصيلات على ديون مطفأة",Income,FALSE,DELTA TES,CPC,,,moyen,
+74700000,"Produits exceptionnels - Dégrèvements d'impôts autres qu'impôts sur les bénéfices - إيرادات استثنائية - إعفاءات ضريبية غير ضرائب الأرباح",Income,TRUE,DELTA TES,CPC,,,moyen,
+74800000,"Produits exceptionnels divers - إيرادات استثنائية متنوعة",Income,FALSE,DELTA TES,CPC,,,moyen,
+74810000,"Indemnité d'assurance - تعويض التأمين",Income,FALSE,DELTA TES,CPC,,,moyen,
+74820000,"Produits exceptionnels - Lots - إيرادات استثنائية - جوائز",Income,FALSE,DELTA TES,CPC,,,moyen,
+74830000,"Produits exceptionnels - Bonis provenant de clauses d'indexation - إيرادات استثنائية - مكافآت ناتجة عن بنود المقارنة",Income,FALSE,DELTA TES,CPC,,,moyen,
+74840000,"Produits exceptionnels - Bonis provenant du rachat par l'entreprise d'actions et d'obligations émises par elle-même - إيرادات استثنائية - مكافآت ناتجة عن إعادة شراء المؤسسة لأسهم وسندات أصدرتها بنفسها",Income,FALSE,DELTA TES,CPC,,,moyen,
+76000000,"Produits exceptionnels - Subventions d'exploitation - إيرادات استثنائية - إعانات التشغيل",Income,FALSE,DELTA TES,CPC,,,moyen,
+77000000,"Revenus des prêts et autres créances immobilisées - إيرادات القروض والمستحقات الثابتة الأخرى",Income,FALSE,DELTA TES,CPC,,,faible,
+77060000,"Revenus des prêts - إيرادات القروض",Income,FALSE,DELTA TES,CPC,,,faible,
+77070000,"Revenus des créances immobilisées - إيرادات المستحقات الثابتة",Income,FALSE,DELTA TES,CPC,,,moyen,
+77100000,"Revenus des titres immobilisés et des valeurs mobilières de placement - إيرادات الأوراق المالية الثابتة وأوراق الاستثمار المالية",Income,FALSE,DELTA TES,CPC,,,moyen,
+77110000,"Revenus des titres immobilisés - إيرادات الأوراق المالية الثابتة",Income,FALSE,DELTA TES,CPC,,,moyen,
+77140000,"Revenus des valeurs mobilières de placement - إيرادات أوراق الاستثمار المالية",Income,FALSE,DELTA TES,CPC,,,moyen,
+77200000,"Revenus des comptes courants et dépôts - إيرادات الحسابات الجارية والودائع",Income,FALSE,DELTA TES,CPC,,,moyen,
+77600000,"Escomptes obtenus - خصومات محصل عليها",Income,FALSE,DELTA TES,CPC,,,faible,
+77800000,"Gains de change - مكاسب الصرف",Income,FALSE,DELTA TES,CPC,,,moyen,
+78000000,"Reprises sur amortissements - استرداد الإهتلاك",Income,FALSE,DELTA TES,CPC,,,moyen,
+78010000,"Reprises sur amortissements des immobilisations incorporelles et corporelles - استردادات إهتلاك الأصول غير الملموسة والملموسة",Income,FALSE,DELTA TES,CPC,,,moyen,
+78011000,"Reprises sur amortissements des immobilisations incorporelles - استردادات إهتلاك الأصول غير الملموسة",Income,FALSE,DELTA TES,CPC,,,moyen,
+78012000,"Reprises sur amortissements des immobilisations corporelles - استردادات إهتلاك الأصول الملموسة",Income,FALSE,DELTA TES,CPC,,,moyen,
+78100000,"Reprises sur provisions d'exploitation - استردادات مخصصات التشغيل",Income,FALSE,DELTA TES,CPC,,,moyen,
+78500000,"Reprises sur provisions pour dépréciation - استردادات مخصصات انخفاض القيمة",Income,FALSE,DELTA TES,CPC,,,moyen,
+78700000,"Reprises sur provisions pour risques et charges - استردادات مخصصات المخاطر والأعباء",Income,FALSE,DELTA TES,CPC,,,moyen,
+78750000,"Reprises sur provisions exceptionnelles - استردادات مخصصات استثنائية",Income,FALSE,DELTA TES,CPC,,,moyen,
+78760000,"Reprises sur dépréciations exceptionnelles - استردادات انخفاض قيمة استثنائية",Income,FALSE,DELTA TES,CPC,,,moyen,
+79000000,"Frais à immobiliser ou à transférer - مصاريف لتكون مرسملة أو محولة",Income,FALSE,DELTA TES,CPC,,,faible,
+79100000,"Frais à immobiliser - مصاريف لتكون مرسملة",Income,FALSE,DELTA TES,CPC,,,faible,
+79200000,"Charges imputables à des tiers - مصاريف منسوبة إلى أطراف ثالثة",Income,FALSE,DELTA TES,CPC,,,faible,
+79210000,"Frais à transférer aux comptes de cession d'éléments d'actif - مصاريف لتحويل إلى حسابات التخلي عن عناصر الأصول",Income,FALSE,DELTA TES,CPC,,,faible,
+79220000,"Avantages en nature - مزايا عينية",Income,FALSE,DELTA TES,CPC,,,faible,
+82000000,"Résultat d'exploitation - نتيجة التشغيل",Income,FALSE,DELTA TES,CPC,,,faible,
+83000000,"Résultat des opérations particulières - نتيجة العمليات الخاصة",Income,FALSE,DELTA TES,CPC,,,faible,
+84000000,"Plus-values de cession - أرباح رأس المال من البيع",Income,FALSE,DELTA TES,CPC,,,élevé,
+84900000,"Moins-values de cession - خسائر رأس المال من البيع",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+85000000,"Résultat net avant impôt - صافي الربح قبل الضريبة",Income,FALSE,DELTA TES,CPC,,,faible,
+85500000,"Réintégration des plus-values à réinvestir - إعادة دمج أرباح رأس المال لإعادة الاستثمار",Income,FALSE,DELTA TES,CPC,,,élevé,
+85900000,"Engagement de réinvestir - التزام بإعادة الاستثمار",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+86000000,"Impôt sur le résultat - ضريبة على النتيجة",Expenses,FALSE,DELTA TES,CPC,,,élevé,
+87000000,"Résultat net de la période - صافي نتيجة الفترة",Income,FALSE,DELTA TES,CPC,,,moyen,
+90000000,"Comptes réfléchis - حسابات معكوسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+90300000,"Stocks réfléchis - مخزون معكوس",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+90400000,"Achats réfléchis - مشتريات معكوسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+90600000,"Charges par nature et dotations réfléchies - مصاريف حسب الطبيعة ومخصصات معكوسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+90700000,"Produits d'exploitation réfléchis - إيرادات تشغيل معكوسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+90800000,"Résultat réfléchi - نتيجة معكوسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+91000000,"Reclassement préalable des charges - إعادة تصنيف أولي للمصاريف",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+91900000,"Reclassement préalable des produits - إعادة تصنيف أولي للإيرادات",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+92000000,"Centre d'administration - مركز الإدارة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+92400000,"Centre d'approvisionnement - مركز التوريد",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+92500000,"Centre de production - مركز الإنتاج",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+92700000,"Centre de distribution - مركز التوزيع",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+92800000,"Centre des activités non professionnelles - مركز الأنشطة غير المهنية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+93000000,"Coût et prix de revient - التكلفة وسعر التكلفة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94000000,"Inventaire permanent des stocks de marchandises - الجرد الدائم لمخزون البضائع",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94100000,"Matières premières et autres approvisionnements - مواد خام وتوريدات أخرى",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94200000,"Emballages - تغليف",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94300000,"En-cours de production de biens - أعمال جارية لإنتاج السلع",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94400000,"Produits intermédiaires - منتجات وسيطة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94500000,"Produits finis - منتجات نهائية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94600000,"Produits résiduels - منتجات متبقية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+94900000,"Provisions pour dépréciation des stocks et des en-cours - مخصصات انخفاض قيمة المخزون والأعمال الجارية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+96000000,"Écart sur coûts préétablis : matières - فروق عن التكاليف المحددة سلفاً : المواد",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+96300000,"Écarts sur main d'œuvre - فروق عن الأيدي العاملة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+96600000,"Écarts sur d'autres charges - فروق عن مصاريف أخرى",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+96800000,"Écart sur frais centraux d'analyse imputés - فروق عن مصاريف مراكز التحليل المسندة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97000000,"Différences d'incorporation sur matières - فروق الإدماج على المواد",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97100000,"Différences sur amortissements provisionnés et à charge d'incorporation - فروق عن إهتلاكات مخصصة وعن إدماج",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97200000,"Éléments supplétifs incorporés - عناصر إضافية مدمجة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97400000,"Différence d'inventaire constatées - فروق جرد مسجلة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97500000,"Différences sur coût et taux de cession - فروق عن التكلفة ومعدل التحويل",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97600000,"Différence sur niveau d'activité - فروق عن مستوى النشاط",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97700000,"Différences d'exploitation non incorporées - فروق تشغيل غير مدمجة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+97800000,"Différence sur résultats - فروق عن النتائج",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+98000000,"Résultats analytiques d'exploitation - نتائج تحليلية للتشغيل",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+98100000,"Résultats analytiques - نتائج تحليلية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+98600000,"Report des écarts de coûts préétablis - ترحيل فروق التكاليف المحددة سلفاً",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+98700000,"Report des écarts sur coûts préétablis - ترحيل فروق التكاليف المحددة سلفاً",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+98800000,"Report des résultats - ترحيل النتائج",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+99000000,"Liaisons internes - روابط داخلية",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+99100000,"Liaisons internes dans le même établissement - روابط داخلية في نفس المؤسسة",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+99600000,"Cessions reçues d'autres établissements - تنازلات مستلمة من مؤسسات أخرى",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+99700000,"Cessions fournies à d'autres établissements - تنازلات مقدمة إلى مؤسسات أخرى",Off-Balance Sheet,FALSE,DELTA TES,ANALYTIQUE,,,faible,
+99900001,"Gain de change - مكاسب الصرف",Income,FALSE,DELTA TES,CPC,,,moyen,
+99900002,"Perte de change - خسائر الصرف",Expenses,FALSE,DELTA TES,CPC,,,moyen,
+99900100,"Écarts de caisse pertes - فروق الصندوق خسائر",Expenses,FALSE,DELTA TES,CPC,,,faible,
+99900200,"Écarts de caisse gains - فروق الصندوق مكاسب",Income,FALSE,DELTA TES,CPC,,,faible,
+999997,"Gain d'escompte - مكاسب الخصم",Income,FALSE,DELTA TES,CPC,,,faible,
+999998,"Perte d'escompte - خسائر الخصم",Expenses,FALSE,DELTA TES,CPC,,,faible,
+99999900,"Profits/pertes non distribués - أرباح/خسائر غير موزعة",Equity,FALSE,DELTA TES,BILAN,,,moyen,
